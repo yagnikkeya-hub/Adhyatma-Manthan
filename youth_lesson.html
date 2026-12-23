@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ lesson.title }} — Youth Corner · Adhyatma Manthan</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/youth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .yc-reader-hero {
+            background: radial-gradient(circle at 50% 20%, #2A172D 0%, #160D18 100%);
+            color: #FFFFFF;
+            padding: 70px 24px 60px;
+            text-align: center;
+            border-bottom: 3px solid var(--yc-gold);
+            position: relative;
+        }
+
+        .yc-reader-container {
+            max-width: 820px;
+            margin: -30px auto 80px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .yc-reader-card {
+            background: #FFFFFF;
+            border: 1px solid var(--yc-border);
+            border-radius: var(--yc-radius-lg);
+            padding: 45px 40px;
+            box-shadow: var(--yc-shadow-md);
+        }
+
+        @media (max-width: 768px) {
+            .yc-reader-card {
+                padding: 28px 20px;
+            }
+        }
+
+        .yc-lesson-meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #F0ECE4;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.86rem;
+            color: var(--yc-text-muted);
+        }
+
+        .yc-hook-quote {
+            background: #FAF7F2;
+            border-left: 4px solid var(--yc-saffron);
+            border-radius: 0 10px 10px 0;
+            padding: 18px 22px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--yc-plum);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .yc-terms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            margin: 24px 0 32px;
+        }
+
+        .yc-term-pill {
+            background: var(--yc-parchment);
+            border: 1px solid var(--yc-border);
+            border-radius: var(--yc-radius-sm);
+            padding: 12px 14px;
+        }
+
+        .yc-term-name {
+            font-family: 'Cinzel', serif;
+            font-size: 0.82rem;
+            color: var(--yc-saffron);
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .yc-term-def {
+            font-size: 0.85rem;
+            color: var(--yc-text-dark);
+            line-height: 1.45;
+        }
+
+        .yc-section-narrative {
+            margin-bottom: 28px;
+        }
+
+        .yc-section-narrative h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--yc-plum);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .yc-section-narrative p {
+            font-size: 1.02rem;
+            color: var(--yc-text-dark);
+            line-height: 1.8;
+            white-space: pre-line;
+            margin-bottom: 12px;
+        }
+
+        .yc-takeaway-banner {
+            background: #F4F8F6;
+            border: 1.5px solid #A2D4BE;
+            border-radius: var(--yc-radius-md);
+            padding: 22px 24px;
+            margin: 32px 0;
+            font-size: 0.96rem;
+            line-height: 1.65;
+            color: #16462E;
+        }
+
+        .yc-reflection-card {
+            background: linear-gradient(135deg, #2A172D 0%, #150918 100%);
+            color: #FFFFFF;
+            border-radius: var(--yc-radius-md);
+            padding: 26px 24px;
+            margin-bottom: 30px;
+        }
+
+        .yc-nav-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #EFEAE2;
+            padding-top: 24px;
+            margin-top: 35px;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+    </style>
+</head>
+<body class="yc-page-wrapper">
+
+    <!-- Shared Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <img src="/static/images/logo.svg" alt="Adhyatma Manthan - The Eternal Path" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/chat">Spiritual Guide</a></li>
+                <li><a href="/daily-shloka">Daily Shloka</a></li>
+                <li><a href="/youth" class="active">Youth Corner</a></li>
+                <li><a href="/scriptures">Bhagavad Gita</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()" role="button" tabindex="0" aria-label="Toggle navigation">&#9776;</div>
+        </div>
+    </nav>
+
+    <!-- Header & Breadcrumbs -->
+    <header class="yc-reader-hero">
+        <div style="max-width: 820px; margin: 0 auto;">
+            <div style="font-family: 'Cinzel', serif; font-size: 0.78rem; letter-spacing: 2px; color: #E2B961; text-transform: uppercase; margin-bottom: 10px;">
+                THE ROOTS CURRICULUM &bull; LEVEL {{ lesson.level }} · {{ level.badge }}
+            </div>
+            <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 4vw, 2.7rem); color: #FFFFFF; line-height: 1.25; margin-bottom: 14px;">
+                {{ lesson.title }}
+            </h1>
+            <div style="font-size: 0.88rem; color: #D4C9BC;">
+                ⏱ {{ lesson.read_time }} Reading Journey &bull; Guided Discovery
+            </div>
+        </div>
+    </header>
+
+    <!-- Reading Container -->
+    <main class="yc-reader-container">
+        <article class="yc-reader-card">
+            
+            <div class="yc-lesson-meta-bar">
+                <div>
+                    <a href="/youth#pillarLearn" style="color: var(--yc-saffron); font-weight: 600; text-decoration: none;">&larr; Back to All Levels</a>
+                </div>
+                <div style="display: flex; gap: 8px;">
+                    <button type="button" class="yc-btn-unravel-toggle" onclick="markLessonComplete('{{ lesson.slug }}', this)">
+                        ✓ Mark Lesson Complete
+                    </button>
+                    <a href="/chat" class="yc-btn-unravel-toggle" style="text-decoration: none;">
+                        💬 Ask Guide
+                    </a>
+                </div>
+            </div>
+
+            <!-- Curiosity Hook -->
+            <div class="yc-hook-quote">
+                &ldquo;{{ lesson.curiosity_hook }}&rdquo;
+            </div>
+
+            <!-- Sanskrit Vocabulary Anchor -->
+            {% if lesson.sanskrit_terms %}
+            <div style="margin-bottom: 24px;">
+                <span style="font-family: 'Cinzel', serif; font-size: 0.78rem; letter-spacing: 1.5px; color: var(--yc-saffron); font-weight: 700; text-transform: uppercase;">
+                    Sanskrit Keys to Unlock Understanding
+                </span>
+                <div class="yc-terms-grid">
+                    {% for term in lesson.sanskrit_terms %}
+                    <div class="yc-term-pill">
+                        <span class="yc-term-name">{{ term.term }}</span>
+                        <span class="yc-term-def">{{ term.meaning }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Core Narrative Sections -->
+            {% for sec in lesson.content_sections %}
+            <section class="yc-section-narrative">
+                <h3>{{ sec.heading }}</h3>
+                <p>{{ sec.body }}</p>
+            </section>
+            {% endfor %}
+
+            <!-- Practical Takeaway -->
+            <div class="yc-takeaway-banner">
+                <strong style="display: block; font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; color: #103823;">
+                    🌱 Real-Life Takeaway
+                </strong>
+                {{ lesson.practical_takeaway }}
+            </div>
+
+            <!-- Swadhyaya Contemplation -->
+            <div class="yc-reflection-card">
+                <span style="font-family: 'Cinzel', serif; font-size: 0.76rem; letter-spacing: 2px; color: #E2B961; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 8px;">
+                    ✦ SWADHYAYA · REFLECTION FOR TODAY ✦
+                </span>
+                <p style="font-family: 'Playfair Display', serif; font-size: 1.15rem; font-style: italic; line-height: 1.5; margin-bottom: 16px;">
+                    &ldquo;{{ lesson.reflection_question }}&rdquo;
+                </p>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <a href="/dashboard" class="yc-btn-primary" style="padding: 8px 18px; font-size: 0.82rem;">Record in Dashboard &rarr;</a>
+                    <a href="/audio" class="yc-btn-secondary" style="padding: 8px 18px; font-size: 0.82rem;">2-Min Quiet Breath &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="yc-nav-controls">
+                <div>
+                    {% if prev_lesson %}
+                    <a href="/youth/lesson/{{ prev_lesson.slug }}" style="color: var(--yc-plum); font-weight: 600; text-decoration: none; font-size: 0.88rem;">
+                        &larr; {{ prev_lesson.title }}
+                    </a>
+                    {% endif %}
+                </div>
+                <div>
+                    {% if next_lesson %}
+                    <a href="/youth/lesson/{{ next_lesson.slug }}" class="yc-btn-primary" style="padding: 8px 20px; font-size: 0.86rem;">
+                        Next: {{ next_lesson.title }} &rarr;
+                    </a>
+                    {% else %}
+                    <a href="/youth#pillarLearn" class="yc-btn-primary" style="padding: 8px 20px; font-size: 0.86rem;">
+                        Return to All Modules &uarr;
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- Professional Brand Footer -->
+    <footer class="brand-footer">
+        <div class="brand-footer-container">
+            <div class="brand-footer-top">
+                <div class="footer-brand-col">
+                    <a href="/" class="footer-logo-link">
+                        <img src="/static/images/logo.svg" alt="Adhyatma Manthan Logo" class="footer-logo-img">
+                    </a>
+                    <p class="footer-mission-text">
+                        Exploring timeless Sanatan Dharma wisdom through spiritual guidance, sacred teachings, and mindful daily practices.
+                    </p>
+                </div>
+                <div class="footer-nav-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="/scriptures">Bhagavad Gita</a></li>
+                        <li><a href="/library">Shloka Library</a></li>
+                        <li><a href="/youth">Youth Corner</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="brand-footer-bottom">
+                <div class="footer-blessing-signature">
+                    Sarve Bhavantu Sukhinah &mdash; May all beings be happy.
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2026 Adhyatma Manthan. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+    <script>
+        function markLessonComplete(slug, btn) {
+            try {
+                let saved = JSON.parse(localStorage.getItem('adhyatma_youth_saved') || '{}');
+                if (!saved.completedLessons) saved.completedLessons = [];
+                if (!saved.completedLessons.includes(slug)) {
+                    saved.completedLessons.push(slug);
+                    localStorage.setItem('adhyatma_youth_saved', JSON.stringify(saved));
+                }
+                btn.innerText = '✓ Completed!';
+                btn.style.background = '#E8F5E9';
+                btn.style.color = '#2E7D32';
+                btn.disabled = true;
+
+                fetch('/api/youth/save_interaction', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ action: 'complete_lesson', payload: { slug: slug } })
+                }).catch(e => console.log(e));
+            } catch (e) {}
+        }
+    </script>
+</body>
+</html>

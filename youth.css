@@ -1,0 +1,972 @@
+/* =================================================================
+   ADHYATMA MANTHAN — YOUTH CORNER: UNIFIED SACRED DESIGN
+   Flawlessly Harmonized with Home, Daily Shloka, & Shloka Library
+   ================================================================= */
+
+:root {
+    --yc-plum: #1E121E;
+    --yc-deep-plum: #140A14;
+    --yc-surface-plum: #251624;
+    --yc-parchment: #FDFBF7;
+    --yc-card-bg: #FFFFFF;
+    --yc-gold: #C49000;
+    --yc-gold-light: #E0BA55;
+    --yc-gold-glow: rgba(196, 144, 0, 0.25);
+    --yc-saffron: #D35400;
+    --yc-saffron-light: #FF8F00;
+    --yc-teal: #1E3D3D;
+    --yc-brown-text: #2C221E;
+    --yc-muted-brown: #5C4F47;
+    --yc-border-sacred: #E6DDD0;
+    --yc-card-shadow: 0 4px 18px rgba(30, 18, 30, 0.04);
+    --yc-card-shadow-hover: 0 10px 28px rgba(30, 18, 30, 0.09);
+    --yc-radius-sm: 8px;
+    --yc-radius-md: 16px;
+    --yc-radius-lg: 22px;
+    --yc-radius-pill: 50px;
+}
+
+body.yc-page-wrapper {
+    background-color: var(--yc-parchment);
+    color: var(--yc-brown-text);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* -----------------------------------------------------------------
+   1. SACRED HERO: MATCHES HOME & DAILY SHLOKA EXACTLY
+   ----------------------------------------------------------------- */
+.yc-hero {
+    position: relative;
+    background: radial-gradient(circle at 50% 25%, #251624 0%, #170C16 60%, #0D060D 100%);
+    color: #FFFFFF;
+    padding: 85px 24px 75px;
+    text-align: center;
+    border-bottom: 3px solid var(--yc-gold);
+    overflow: hidden;
+}
+
+.yc-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: radial-gradient(rgba(224, 186, 85, 0.12) 1px, transparent 1px);
+    background-size: 32px 32px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.yc-hero::after {
+    content: "ॐ";
+    position: absolute;
+    font-size: clamp(16rem, 28vw, 26rem);
+    color: rgba(255, 255, 255, 0.035);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    font-family: 'Cinzel', serif;
+    z-index: 1;
+    line-height: 1;
+    user-select: none;
+}
+
+.yc-hero-container {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.yc-eyebrow-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.82rem;
+    letter-spacing: 3px;
+    color: #E2B961;
+    text-transform: uppercase;
+    font-weight: 700;
+    background: rgba(226, 185, 97, 0.12);
+    padding: 6px 20px;
+    border-radius: var(--yc-radius-pill);
+    border: 1px solid rgba(226, 185, 97, 0.35);
+    margin-bottom: 22px;
+}
+
+.yc-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F5E8D0 75%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.yc-hero-p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+    font-style: italic;
+    color: #E6DDD0;
+    line-height: 1.7;
+    max-width: 740px;
+    margin: 0 auto 30px;
+    font-weight: 400;
+}
+
+.yc-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.yc-btn-primary {
+    background: linear-gradient(135deg, var(--yc-teal) 0%, #152929 100%);
+    color: #FFFFFF !important;
+    padding: 13px 32px;
+    border-radius: var(--yc-radius-pill);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 20px rgba(30, 61, 61, 0.25);
+    transition: all 0.25s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.yc-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(30, 61, 61, 0.4);
+}
+
+.yc-btn-secondary {
+    background: #FFFFFF;
+    color: var(--yc-teal) !important;
+    border: 1.5px solid var(--yc-teal);
+    padding: 12px 28px;
+    border-radius: var(--yc-radius-pill);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.yc-btn-secondary:hover {
+    background: #F4EFE6;
+    transform: translateY(-2px);
+}
+
+/* Hero Stats Ribbon */
+.yc-hero-stat-ribbon {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.yc-stat-item {
+    text-align: center;
+}
+
+.yc-stat-num {
+    font-family: 'Cinzel', serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--yc-gold-light);
+    display: block;
+    margin-bottom: 2px;
+}
+
+.yc-stat-label {
+    font-size: 0.8rem;
+    color: #C0B5A7;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* -----------------------------------------------------------------
+   2. STICKY NAV RAIL: CLEAN PARCHMENT DOCK
+   ----------------------------------------------------------------- */
+.yc-sticky-rail {
+    position: sticky;
+    top: 78px;
+    z-index: 100;
+    background: rgba(253, 251, 247, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--yc-border-sacred);
+    padding: 10px 18px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.yc-rail-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.yc-rail-container::-webkit-scrollbar {
+    display: none;
+}
+
+.yc-rail-pills {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.yc-rail-pill {
+    padding: 7px 16px;
+    border-radius: var(--yc-radius-pill);
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    color: var(--yc-muted-brown);
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.yc-rail-pill:hover,
+.yc-rail-pill.active {
+    background: var(--yc-plum);
+    color: #FFFFFF;
+    border-color: var(--yc-plum);
+    transform: translateY(-1px);
+}
+
+/* Main Container */
+.yc-main-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 20px 85px;
+}
+
+.yc-section-block {
+    margin-bottom: 70px;
+    scroll-margin-top: 140px;
+}
+
+.yc-section-header-wrap {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 36px;
+}
+
+.yc-section-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    color: var(--yc-gold);
+    text-transform: uppercase;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+.yc-section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.85rem, 3.4vw, 2.35rem);
+    color: var(--yc-teal);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.yc-section-sub {
+    font-size: 0.98rem;
+    color: var(--yc-muted-brown);
+    line-height: 1.7;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 02: CURIOSITY STARTER CARDS
+   ----------------------------------------------------------------- */
+.yc-curiosity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.yc-curiosity-card {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 26px 22px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--yc-card-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.yc-curiosity-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--yc-gold) 0%, var(--yc-saffron) 100%);
+    opacity: 0.8;
+}
+
+.yc-curiosity-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--yc-gold);
+    box-shadow: var(--yc-card-shadow-hover);
+}
+
+.yc-curiosity-icon {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    display: inline-block;
+}
+
+.yc-curiosity-prompt {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--yc-brown-text);
+    margin-bottom: 8px;
+    line-height: 1.35;
+}
+
+.yc-curiosity-target {
+    font-size: 0.84rem;
+    color: var(--yc-saffron);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 03: PILLAR 01 — THE ROOTS (ACCORDION)
+   ----------------------------------------------------------------- */
+.yc-curriculum-container {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-lg);
+    padding: 36px 30px;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-level-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.yc-level-card {
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    background: var(--yc-parchment);
+    overflow: hidden;
+    transition: border-color 0.2s;
+}
+
+.yc-level-card:hover {
+    border-color: #D6C4A6;
+}
+
+.yc-level-header {
+    padding: 20px 24px;
+    background: #FFFFFF;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.yc-level-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.yc-level-badge {
+    background: var(--yc-plum);
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 4px 12px;
+    border-radius: var(--yc-radius-pill);
+    text-transform: uppercase;
+}
+
+.yc-level-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--yc-brown-text);
+    font-weight: 700;
+    margin: 0;
+}
+
+.yc-level-focus {
+    font-size: 0.88rem;
+    color: var(--yc-muted-brown);
+    margin-top: 4px;
+}
+
+.yc-level-toggle-icon {
+    font-size: 1rem;
+    color: var(--yc-gold);
+    transition: transform 0.25s;
+    background: #FAF7F0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--yc-border-sacred);
+}
+
+.yc-level-card.open .yc-level-toggle-icon {
+    transform: rotate(180deg);
+}
+
+.yc-level-lessons-wrap {
+    padding: 22px 24px;
+    border-top: 1px dashed var(--yc-border-sacred);
+    display: none;
+    background: #FAF7F2;
+}
+
+.yc-level-card.open .yc-level-lessons-wrap {
+    display: block;
+}
+
+.yc-lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.yc-lesson-card-item {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-sm);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.yc-lesson-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--yc-brown-text);
+    margin-bottom: 8px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.yc-lesson-card-summary {
+    font-size: 0.88rem;
+    color: var(--yc-muted-brown);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.yc-lesson-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #F0ECE4;
+    padding-top: 12px;
+}
+
+.yc-btn-read-lesson {
+    background: var(--yc-teal);
+    color: #FFFFFF !important;
+    padding: 7px 18px;
+    border-radius: var(--yc-radius-pill);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.yc-btn-read-lesson:hover {
+    background: var(--yc-saffron);
+}
+
+/* -----------------------------------------------------------------
+   SECTION 04: TRADITIONS (SACRED PARCHMENT CARDS)
+   ----------------------------------------------------------------- */
+.yc-tradition-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 22px;
+}
+
+.yc-tradition-card {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-tradition-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--yc-gold) 0%, var(--yc-saffron) 100%);
+}
+
+.yc-tradition-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--yc-card-shadow-hover);
+    border-color: var(--yc-gold);
+}
+
+.yc-tradition-cat-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.74rem;
+    letter-spacing: 1.5px;
+    color: var(--yc-saffron);
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.yc-tradition-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--yc-brown-text);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.yc-tradition-summary {
+    font-size: 0.92rem;
+    color: var(--yc-brown-text);
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.yc-tradition-reveal-body {
+    display: none;
+    background: var(--yc-parchment);
+    border-radius: var(--yc-radius-sm);
+    padding: 16px;
+    margin: 12px 0;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    border-left: 3px solid var(--yc-gold);
+}
+
+.yc-btn-unravel-toggle {
+    background: transparent;
+    border: 1px solid var(--yc-border-sacred);
+    padding: 6px 14px;
+    border-radius: var(--yc-radius-pill);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--yc-brown-text);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.yc-btn-unravel-toggle:hover {
+    border-color: var(--yc-gold);
+    background: #FFFDF8;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 05: APPLY IN LIFE (TEAL & GOLD HIGHLIGHTS)
+   ----------------------------------------------------------------- */
+.yc-apply-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 22px;
+}
+
+.yc-apply-card {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 28px 24px;
+    box-shadow: var(--yc-card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.yc-apply-situation-box {
+    background: #FFF9F3;
+    border-left: 3px solid var(--yc-saffron);
+    padding: 12px 14px;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    color: #643110;
+}
+
+.yc-apply-dharmic-tag {
+    background: #F4EFE6;
+    color: var(--yc-teal);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.yc-apply-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--yc-teal);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.yc-apply-steps-list {
+    margin: 14px 0;
+    padding-left: 20px;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: var(--yc-brown-text);
+}
+
+.yc-apply-experiment-banner {
+    background: #F4F8F6;
+    border: 1px dashed #A3C9B8;
+    border-radius: var(--yc-radius-sm);
+    padding: 12px 14px;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: #194630;
+    margin-top: 14px;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 06: THE WISDOM ATLAS (INTERCONNECTED NODES)
+   ----------------------------------------------------------------- */
+.yc-atlas-container {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-lg);
+    padding: 34px 28px;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-atlas-pill {
+    background: var(--yc-parchment);
+    border: 1px solid var(--yc-border-sacred);
+    color: var(--yc-muted-brown);
+    padding: 6px 14px;
+    border-radius: var(--yc-radius-pill);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.yc-atlas-pill.active {
+    background: var(--yc-plum);
+    color: #FFFFFF;
+    border-color: var(--yc-plum);
+}
+
+.yc-atlas-nodes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.yc-atlas-node-card {
+    background: var(--yc-parchment);
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 18px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.yc-atlas-node-card:hover,
+.yc-atlas-node-card.selected {
+    background: #FFFFFF;
+    border-color: var(--yc-gold);
+    box-shadow: var(--yc-card-shadow-hover);
+    transform: translateY(-2px);
+}
+
+.yc-atlas-node-cat {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    color: var(--yc-saffron);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.yc-atlas-node-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--yc-brown-text);
+    font-weight: 700;
+    margin: 4px 0 6px;
+}
+
+.yc-atlas-node-summary {
+    font-size: 0.86rem;
+    color: var(--yc-muted-brown);
+    line-height: 1.5;
+}
+
+.yc-atlas-trail-panel {
+    background: #FFFDF9;
+    border: 1px solid #E6DDD0;
+    border-left: 4px solid var(--yc-gold);
+    border-radius: var(--yc-radius-sm);
+    padding: 18px 20px;
+    margin-top: 24px;
+    display: none;
+    animation: fadeIn 0.25s ease;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 07: EXPLORATION LAB (DILEMMAS)
+   ----------------------------------------------------------------- */
+.yc-lab-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 860px) {
+    .yc-lab-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.yc-lab-card {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 28px 24px;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-dilemma-option-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--yc-parchment);
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-sm);
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: var(--yc-brown-text);
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.yc-dilemma-option-btn:hover {
+    border-color: var(--yc-gold);
+    background: #FFFFFF;
+}
+
+.yc-dilemma-feedback-box {
+    display: none;
+    background: #FDF9F2;
+    border-left: 3px solid var(--yc-gold);
+    padding: 16px;
+    border-radius: 0 8px 8px 0;
+    margin-top: 14px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+/* -----------------------------------------------------------------
+   SECTION 08: INTERGENERATIONAL BRIDGE
+   ----------------------------------------------------------------- */
+.yc-bridge-container {
+    background: linear-gradient(135deg, #FAF7F2 0%, #F5EDE0 100%);
+    border: 1.5px solid #E2D6C2;
+    border-radius: var(--yc-radius-lg);
+    padding: 38px 30px;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-bridge-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+@media (max-width: 860px) {
+    .yc-bridge-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.yc-story-card {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 22px 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+}
+
+.yc-story-byline {
+    font-size: 0.82rem;
+    color: var(--yc-saffron);
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.yc-story-quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.96rem;
+    color: var(--yc-brown-text);
+    line-height: 1.65;
+    margin-bottom: 12px;
+}
+
+.yc-story-lesson {
+    background: #FAF7F2;
+    border-left: 3px solid var(--yc-gold);
+    padding: 8px 12px;
+    font-size: 0.84rem;
+    color: var(--yc-plum);
+    font-weight: 600;
+}
+
+.yc-ask-form {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 24px 20px;
+}
+
+.yc-ask-textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-sm);
+    font-family: inherit;
+    font-size: 0.92rem;
+    margin-bottom: 12px;
+    resize: vertical;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.yc-ask-textarea:focus {
+    border-color: var(--yc-gold);
+}
+
+/* -----------------------------------------------------------------
+   SAVED TRAY & CLOSING BANNER
+   ----------------------------------------------------------------- */
+.yc-saved-tray {
+    background: #FFFFFF;
+    border: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-md);
+    padding: 24px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 60px;
+    box-shadow: var(--yc-card-shadow);
+}
+
+.yc-closing-banner {
+    background: radial-gradient(circle at 50% 50%, #FAF6EE 0%, #F1E9DA 100%);
+    border-top: 1px solid var(--yc-border-sacred);
+    border-bottom: 1px solid var(--yc-border-sacred);
+    border-radius: var(--yc-radius-lg);
+    padding: 60px 24px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.yc-closing-container {
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.yc-closing-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.3rem);
+    color: var(--yc-teal);
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.yc-closing-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--yc-muted-brown);
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.yc-closing-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}

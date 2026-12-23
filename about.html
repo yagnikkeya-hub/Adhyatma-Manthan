@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Adhyatma Manthan</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ab-plum-deep: #160B18;
+            --ab-plum-surface: #241228;
+            --ab-gold: #C49000;
+            --ab-gold-light: #F7D070;
+            --ab-saffron: #D35400;
+            --ab-parchment: #FAF7F2;
+            --ab-card-bg: #FFFFFF;
+            --ab-border: #E8DEC8;
+            --ab-text-dark: #231B19;
+            --ab-text-muted: #665853;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--ab-parchment);
+            color: var(--ab-text-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 1. HERO SECTION */
+        .about-hero {
+            position: relative;
+            background: radial-gradient(circle at 50% 25%, #251624 0%, #170C16 60%, #0D060D 100%);
+            color: white;
+            padding: 85px 24px 90px;
+            text-align: center;
+            border-bottom: 3px solid var(--ab-gold);
+            overflow: hidden;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: rgba(196, 144, 0, 0.15);
+            border: 1px solid rgba(247, 208, 112, 0.4);
+            color: #F7D070;
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .about-hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            font-weight: 700;
+            margin: 0 0 16px 0;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F5E8D0 75%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 0.5px;
+        }
+
+        .about-hero p {
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            color: #E8DDD0;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        /* 2. MAIN STORY CONTAINER */
+        .story-container {
+            max-width: 960px;
+            margin: -40px auto 70px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* 3. INTERACTIVE PHILOSOPHY CARD */
+        .ab-sacred-card {
+            background: var(--ab-card-bg);
+            border-radius: 20px;
+            padding: 44px 40px;
+            box-shadow: 0 15px 40px rgba(22, 13, 24, 0.06);
+            border: 1.5px solid var(--ab-border);
+            margin-bottom: 40px;
+        }
+
+        .ab-section-eyebrow {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--ab-saffron);
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        .ab-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: var(--ab-plum-deep);
+            margin: 0 0 16px;
+            line-height: 1.25;
+        }
+
+        .ab-intro-p {
+            font-size: 1.04rem;
+            color: var(--ab-text-muted);
+            line-height: 1.8;
+            margin: 0 0 32px;
+        }
+
+        /* INTERACTIVE PILL TABS */
+        .ab-interactive-switch {
+            display: flex;
+            gap: 12px;
+            background: #F4EFE8;
+            padding: 6px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            border: 1px solid var(--ab-border);
+        }
+
+        .ab-switch-btn {
+            flex: 1;
+            padding: 12px 18px;
+            border-radius: 9px;
+            border: none;
+            background: transparent;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ab-text-muted);
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .ab-switch-btn.active {
+            background: var(--ab-card-bg);
+            color: var(--ab-plum-deep);
+            box-shadow: 0 4px 14px rgba(30, 18, 30, 0.08);
+            border: 1px solid rgba(196, 144, 0, 0.3);
+        }
+
+        /* PILL CONTENT CARDS */
+        .ab-concept-content {
+            display: none;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .ab-concept-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .ab-concept-card-body {
+            background: #FDFBF7;
+            border: 1.5px solid #EADBCE;
+            border-radius: 16px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ab-concept-watermark {
+            position: absolute;
+            right: 20px;
+            bottom: -20px;
+            font-size: 8rem;
+            font-family: 'Cinzel', serif;
+            color: rgba(196, 144, 0, 0.07);
+            line-height: 1;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .ab-concept-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .ab-devanagari-badge {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--ab-plum-deep);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .ab-concept-subtitle {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--ab-saffron);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .ab-concept-text {
+            font-size: 1rem;
+            color: #4A3E39;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* INTERACTIVE CHURN WHEEL */
+        .ab-churn-container {
+            background: radial-gradient(circle at 50% 25%, #251624 0%, #170C16 100%);
+            color: #FFFFFF;
+            border-radius: 16px;
+            padding: 28px;
+            border: 1px solid rgba(196, 144, 0, 0.35);
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .ab-churn-icon-box {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: rgba(196, 144, 0, 0.15);
+            border: 1.5px dashed var(--ab-gold-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: transform 0.6s ease;
+        }
+
+        .ab-churn-icon-box:hover {
+            transform: rotate(180deg);
+        }
+
+        /* 4. FOUR SACRED PILLARS INTERACTIVE GRID */
+        .ab-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin: 36px 0;
+        }
+
+        .ab-pillar-card {
+            background: #FFFFFF;
+            border: 1.5px solid var(--ab-border);
+            border-radius: 16px;
+            padding: 24px;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .ab-pillar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(30, 18, 30, 0.08);
+            border-color: var(--ab-gold);
+        }
+
+        .ab-pillar-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+
+        .ab-pillar-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            color: var(--ab-plum-deep);
+            margin: 0 0 8px;
+        }
+
+        .ab-pillar-desc {
+            font-size: 0.88rem;
+            color: var(--ab-text-muted);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* 5. INTERACTIVE REFLECTION ACCORDION */
+        .ab-reflection-block {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 40px;
+            border: 1.5px solid var(--ab-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            margin-bottom: 35px;
+        }
+
+        .ab-accordion-item {
+            border-bottom: 1px solid #EFE8DE;
+            padding: 18px 0;
+        }
+
+        .ab-accordion-item:last-child {
+            border-bottom: none;
+        }
+
+        .ab-accordion-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--ab-plum-deep);
+            font-weight: 600;
+        }
+
+        .ab-accordion-arrow {
+            font-size: 1.2rem;
+            color: var(--ab-gold);
+            transition: transform 0.25s ease;
+        }
+
+        .ab-accordion-body {
+            display: none;
+            padding-top: 12px;
+            font-size: 0.94rem;
+            color: var(--ab-text-muted);
+            line-height: 1.7;
+        }
+
+        .ab-accordion-item.open .ab-accordion-body {
+            display: block;
+        }
+
+        .ab-accordion-item.open .ab-accordion-arrow {
+            transform: rotate(180deg);
+        }
+
+        /* 6. GOLDEN BANNER & ACADEMIC BADGE */
+        .ab-guiding-quote {
+            background: linear-gradient(135deg, #FFFDF8 0%, #F5EAE0 100%);
+            border-left: 5px solid var(--ab-gold);
+            border-radius: 16px;
+            padding: 30px 34px;
+            margin: 35px 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.22rem;
+            line-height: 1.75;
+            color: #4A3E39;
+            font-style: italic;
+            box-shadow: 0 6px 20px rgba(196, 144, 0, 0.08);
+        }
+
+        .ab-academic-box {
+            background: #FFFFFF;
+            border-radius: 18px;
+            padding: 34px 28px;
+            text-align: center;
+            border: 1.5px dashed var(--ab-gold);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+        }
+
+        .ab-academic-box h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--ab-plum-deep);
+            margin: 0 0 8px;
+        }
+
+        .ab-academic-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #C49000 0%, #D35400 100%);
+            color: #FFFFFF;
+            padding: 13px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-top: 20px;
+            box-shadow: 0 6px 20px rgba(211, 84, 0, 0.25);
+            transition: all 0.25s ease;
+        }
+
+        .ab-academic-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(211, 84, 0, 0.35);
+        }
+
+        @media (max-width: 768px) {
+            .ab-sacred-card, .ab-reflection-block {
+                padding: 24px;
+            }
+            .ab-churn-container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Shared Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <img src="/static/images/logo.svg" alt="Adhyatma Manthan - The Eternal Path" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/chat">Spiritual Guide</a></li>
+
+                <li class="dropdown">
+                    <button class="dropdown-btn" type="button" onclick="toggleDropdown(this)">Daily Practices &#9662;</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="/daily-shloka">Daily Shloka</a></li>
+                        <li><a href="/audio">Meditation &amp; Audio</a></li>
+                        <li><a href="/dashboard">Growth Dashboard</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <button class="dropdown-btn" type="button" onclick="toggleDropdown(this)">Wisdom Library &#9662;</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="/library">Shloka Library</a></li>
+                        <li><a href="/scriptures">Explore Bhagavad Gita</a></li>
+                        <li><a href="/festivals">Festival Companion</a></li>
+                        <li><a href="/youth">Youth Corner</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="/about" class="active">About Us</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        </div>
+    </nav>
+
+    <!-- Unified Hero -->
+    <section class="about-hero">
+        <span class="hero-tag">✦ The Story &amp; Philosophy ✦</span>
+        <h1>Adhyatma Manthan</h1>
+        <p>The journey from simply knowing about God to living with divine clarity, purpose, and peace in modern life.</p>
+    </section>
+
+    <div class="story-container">
+
+        <!-- 1. INTERACTIVE STORY OF OUR NAME -->
+        <div class="ab-sacred-card">
+            <span class="ab-section-eyebrow">THE LIVING ROOTS OF OUR VISION</span>
+            <h2 class="ab-card-title">Why We Created Adhyatma Manthan</h2>
+            <p class="ab-intro-p">
+                We live in a world overflowing with information, yet starve for genuine inner calm. <strong>Adhyatma Manthan</strong> was born from a simple conviction: the timeless teachings of Sanatan Dharma are not ancient museum relics—they are actionable, practical guides for modern human flourishing.
+            </p>
+
+            <!-- Interactive Concept Switcher -->
+            <div class="ab-interactive-switch">
+                <button type="button" class="ab-switch-btn active" onclick="switchConceptTab('adhyatma', this)">
+                    <span>🪷</span> <strong>1. अध्यात्म (Adhyatma)</strong>
+                </button>
+                <button type="button" class="ab-switch-btn" onclick="switchConceptTab('manthan', this)">
+                    <span>🌊</span> <strong>2. मन्थन (Manthan)</strong>
+                </button>
+                <button type="button" class="ab-switch-btn" onclick="switchConceptTab('synthesis', this)">
+                    <span>✨</span> <strong>3. The Living Union</strong>
+                </button>
+            </div>
+
+            <!-- Tab 1: Adhyatma -->
+            <div id="tab-adhyatma" class="ab-concept-content active">
+                <div class="ab-concept-card-body" style="border-left: 4px solid var(--ab-saffron);">
+                    <div class="ab-concept-watermark">अधि</div>
+                    <div class="ab-concept-header">
+                        <span class="ab-devanagari-badge">अध्यात्म</span>
+                        <div>
+                            <div class="ab-concept-subtitle">Turning the Gaze Inward</div>
+                            <div style="font-size: 0.85rem; color: var(--ab-text-muted);">From Adhi (directed towards) + Atma (the indwelling soul)</div>
+                        </div>
+                    </div>
+                    <p class="ab-concept-text">
+                        Modern society conditions us to seek validation outward—through social feeds, marks, salaries, and societal applause. <em>Adhyatma</em> is the conscious decision to pause the outer chase. It is discovering the silent sanctuary of the soul that remains unshakeable through wins, losses, exams, and heartbreaks.
+                    </p>
+                    <div style="background: rgba(211, 84, 0, 0.08); padding: 12px 16px; border-radius: 8px; font-size: 0.88rem; color: #8C3B00;">
+                        💡 <strong>In Simple Terms:</strong> While the world asks <em>"What can you achieve?"</em>, Adhyatma asks <em>"Who are you when the noise stops?"</em>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Manthan -->
+            <div id="tab-manthan" class="ab-concept-content">
+                <div class="ab-concept-card-body" style="border-left: 4px solid var(--ab-gold);">
+                    <div class="ab-concept-watermark">मन्थ</div>
+                    <div class="ab-concept-header">
+                        <span class="ab-devanagari-badge">मन्थन</span>
+                        <div>
+                            <div class="ab-concept-subtitle">The Sacred Churning of Mind &amp; Wisdom</div>
+                            <div style="font-size: 0.85rem; color: var(--ab-text-muted);">Inspired by the cosmic churning (Samudra Manthan)</div>
+                        </div>
+                    </div>
+                    <p class="ab-concept-text">
+                        Real spiritual maturity is never reached through blind superstition or passive listening. It demands <em>Manthan</em>—the fearless, respectful churning of thoughts, moral dilemmas, and sacred scriptures. Just as churning milk extracts pure butter, thoughtful inquiry extracts clarity from confusion.
+                    </p>
+                    <div style="background: rgba(196, 144, 0, 0.1); padding: 12px 16px; border-radius: 8px; font-size: 0.88rem; color: #7A5B00;">
+                        🌊 <strong>The Metaphor:</strong> In life, poison (Halahala) often surfaces before the nectar (Amrita). Manthan teaches you how to process pain into wisdom.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 3: Synthesis -->
+            <div id="tab-synthesis" class="ab-concept-content">
+                <div class="ab-concept-card-body" style="border-left: 4px solid #1E3D3D;">
+                    <div class="ab-concept-watermark">योग</div>
+                    <div class="ab-concept-header">
+                        <span class="ab-devanagari-badge">अध्यात्म मन्थन</span>
+                        <div>
+                            <div class="ab-concept-subtitle">Ancient Roots &bull; Modern Wings</div>
+                            <div style="font-size: 0.85rem; color: var(--ab-text-muted);">Transforming eternal principles into daily micro-habits</div>
+                        </div>
+                    </div>
+                    <p class="ab-concept-text">
+                        When inward awareness (Adhyatma) combines with active intellectual inquiry (Manthan), dogma dissolves. Religion stops being an awkward, inherited ritual and becomes a radiant compass that guides your choices, speech, mental health, and relationships every single day.
+                    </p>
+                    <div style="background: rgba(30, 61, 61, 0.08); padding: 12px 16px; border-radius: 8px; font-size: 0.88rem; color: #152929;">
+                        ✨ <strong>Our Core Purpose:</strong> Bringing sacred scriptures down from high shelves into the hands, questions, and hearts of today's generation.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sacred Churn Callout -->
+            <div class="ab-churn-container">
+                <div class="ab-churn-icon-box" title="Click to spin the sacred wheel" onclick="spinWheel(this)">
+                    ☸️
+                </div>
+                <div>
+                    <div style="font-family: 'Playfair Display', serif; font-size: 1.15rem; color: #F7D070; margin-bottom: 4px;">
+                        The Churning of Nectar (Amrita Manthan)
+                    </div>
+                    <div style="font-size: 0.92rem; color: #E8DDD0; line-height: 1.6;">
+                        You do not need to abandon modern life to walk the spiritual path. You only need to pause, reflect, and bring sacred consciousness to whatever duty lies in front of you.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. FOUR PILLARS OF ADHYATMA MANTHAN -->
+        <div style="text-align: center; margin-bottom: 12px;">
+            <span class="ab-section-eyebrow">OUR CORE ARCHITECTURE</span>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--ab-plum-deep); margin: 6px 0;">
+                How We Make Wisdom Accessible
+            </h3>
+        </div>
+
+        <div class="ab-pillars-grid">
+            <div class="ab-pillar-card" onclick="location.href='/chat'">
+                <span class="ab-pillar-icon">🕊️</span>
+                <h4 class="ab-pillar-title">Spiritual Guide</h4>
+                <p class="ab-pillar-desc">
+                    An empathetic conversational sanctuary to share your real burdens, anxiety, anger, or career doubts and receive tailored Dharmic wisdom.
+                </p>
+            </div>
+
+            <div class="ab-pillar-card" onclick="location.href='/scriptures'">
+                <span class="ab-pillar-icon">📖</span>
+                <h4 class="ab-pillar-title">Scripture Explorer</h4>
+                <p class="ab-pillar-desc">
+                    Deconstructs the Bhagavad Gita and Vedic hymns chapter-by-chapter with authentic Sanskrit audio, translation, and everyday life context.
+                </p>
+            </div>
+
+            <div class="ab-pillar-card" onclick="location.href='/youth'">
+                <span class="ab-pillar-icon">🔥</span>
+                <h4 class="ab-pillar-title">Youth Corner</h4>
+                <p class="ab-pillar-desc">
+                    Passing the sacred torch from elders to youth. Step-by-step manuals on how to pray, temple etiquette, japa science, and fasting.
+                </p>
+            </div>
+
+            <div class="ab-pillar-card" onclick="location.href='/dashboard'">
+                <span class="ab-pillar-icon">🌱</span>
+                <h4 class="ab-pillar-title">Growth Tracker</h4>
+                <p class="ab-pillar-desc">
+                    Track daily meditation streaks, shloka reflections, and righteous daily challenges to cultivate mental resilience day by day.
+                </p>
+            </div>
+        </div>
+
+        <!-- 3. INTERACTIVE COMMON QUESTIONS ACCORDION -->
+        <div class="ab-reflection-block">
+            <span class="ab-section-eyebrow">CLEARING DOUBTS</span>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--ab-plum-deep); margin: 6px 0 24px;">
+                Frequently Explored Perspectives
+            </h3>
+
+            <div class="ab-accordion-item open">
+                <div class="ab-accordion-header" onclick="toggleAccordion(this)">
+                    <span>Is Adhyatma Manthan only for deeply religious people?</span>
+                    <span class="ab-accordion-arrow">▼</span>
+                </div>
+                <div class="ab-accordion-body">
+                    Not at all. In Sanatan Dharma, spiritual inquiry (Jijnasa) belongs to anyone seeking peace, purpose, and mastery over their mind. Whether you are a curious student, an agnostic thinker, or a devout practitioner, the teachings of the Gita apply universally to human psychology.
+                </div>
+            </div>
+
+            <div class="ab-accordion-item">
+                <div class="ab-accordion-header" onclick="toggleAccordion(this)">
+                    <span>Why do we need ancient scriptures when we have modern science?</span>
+                    <span class="ab-accordion-arrow">▼</span>
+                </div>
+                <div class="ab-accordion-body">
+                    Science explains the physical mechanisms of the universe (how cells divide, how planets orbit). Spirituality explains the subjective experience of consciousness (how to master grief, how to love unconditionally, and what gives life meaning). Both complement each other harmoniously.
+                </div>
+            </div>
+
+            <div class="ab-accordion-item">
+                <div class="ab-accordion-header" onclick="toggleAccordion(this)">
+                    <span>What makes this platform unique from other spiritual websites?</span>
+                    <span class="ab-accordion-arrow">▼</span>
+                </div>
+                <div class="ab-accordion-body">
+                    Most spiritual sites either provide dry academic translations or unverified blogs. Adhyatma Manthan is built as an interactive living ecosystem—combining verse analysis, an empathetic Spiritual Guide, and an intergenerational Youth Corner where elders and the new generation learn from one another.
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. GUIDING QUOTE -->
+        <div class="ab-guiding-quote">
+            &ldquo;Adhyatma is not a set of rigid rules; it is the joyful homecoming of the soul. It is turning every joy, sorrow, exam, and relationship into a conscious stepping stone toward your highest nature.&rdquo;
+            <span style="display: block; margin-top: 10px; font-size: 0.84rem; font-weight: 700; color: var(--ab-saffron); text-transform: uppercase; letter-spacing: 1.5px; font-style: normal;">
+                — The Guiding Spirit of Adhyatma Manthan
+            </span>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="brand-footer">
+        <div class="brand-footer-container">
+            <div class="brand-footer-top">
+                <div class="footer-brand-col">
+                    <a href="/" class="footer-logo-link">
+                        <img src="/static/images/logo.svg" alt="Adhyatma Manthan Logo" class="footer-logo-img">
+                    </a>
+                    <p class="footer-mission-text">
+                        Exploring timeless Sanatan Dharma wisdom through spiritual guidance, sacred teachings, and mindful daily practices.
+                    </p>
+                    <div class="footer-brand-badge">
+                        <span>✦ Pure Knowledge &bull; Timeless Peace</span>
+                    </div>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="/scriptures">Explore the Bhagavad Gita</a></li>
+                        <li><a href="/library">Shloka Library</a></li>
+                        <li><a href="/daily-shloka">Today's Daily Shloka</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Practices</h4>
+                    <ul>
+                        <li><a href="/audio">Audio &amp; Meditation</a></li>
+                        <li><a href="/youth">Youth Corner</a></li>
+                        <li><a href="/festivals">Festival Companion</a></li>
+                        <li><a href="/dashboard">Growth Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="/chat">Spiritual Guide</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="brand-footer-bottom">
+                <div class="footer-blessing-signature">
+                    Sarve Bhavantu Sukhinah &mdash; May all beings be happy.
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2026 Adhyatma Manthan. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+    <script>
+        function switchConceptTab(tabName, btn) {
+            document.querySelectorAll('.ab-switch-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.ab-concept-content').forEach(c => c.classList.remove('active'));
+            
+            btn.classList.add('active');
+            const target = document.getElementById('tab-' + tabName);
+            if (target) {
+                target.classList.add('active');
+            }
+        }
+
+        function toggleAccordion(header) {
+            const item = header.parentElement;
+            item.classList.toggle('open');
+        }
+
+        let rot = 0;
+        function spinWheel(el) {
+            rot += 180;
+            el.style.transform = `rotate(${rot}deg)`;
+        }
+    </script>
+</body>
+</html>

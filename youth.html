@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Corner — Adhyatma Manthan</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/youth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="yc-page-wrapper">
+
+    <!-- Shared Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <img src="/static/images/logo.svg" alt="Adhyatma Manthan - The Eternal Path" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/chat">Spiritual Guide</a></li>
+
+                <li class="dropdown">
+                    <button class="dropdown-btn" type="button" onclick="toggleDropdown(this)" aria-expanded="false">Daily Practices &#9662;</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="/daily-shloka">Daily Shloka</a></li>
+                        <li><a href="/audio">Meditation &amp; Audio</a></li>
+                        <li><a href="/dashboard">Growth Dashboard</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <button class="dropdown-btn" type="button" onclick="toggleDropdown(this)" aria-expanded="false">Wisdom Library &#9662;</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="/library">Shloka Library</a></li>
+                        <li><a href="/scriptures">Explore Bhagavad Gita</a></li>
+                        <li><a href="/festivals">Festival Companion</a></li>
+                        <li><a href="/youth" class="active">Youth Corner</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()" role="button" tabindex="0" aria-label="Toggle navigation">&#9776;</div>
+        </div>
+    </nav>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 01: IMMERSIVE HERO WITH EDITORIAL INTENT              -->
+    <!-- ============================================================= -->
+    <header class="yc-hero">
+        <div class="yc-hero-container">
+            <div class="yc-eyebrow-badge">
+                <span>✦</span> PASSING THE SACRED TORCH &bull; YOUTH CORNER <span>✦</span>
+            </div>
+            <h1 class="yc-hero-title">
+                Where Ancient Wisdom Meets Modern Life:<br>Learn What Nobody Taught You.
+            </h1>
+            <p class="yc-hero-p">
+                Spirituality isn’t going extinct—it is waiting to be properly understood. Step beyond blind rituals into profound reason, psychological depth, and step-by-step practices built for modern young minds.
+            </p>
+            <div class="yc-hero-actions">
+                <a href="#curiosityStarter" class="yc-btn-primary">
+                    <span>Begin Exploring</span>
+                    <span>&darr;</span>
+                </a>
+                <a href="#pillarConnect" class="yc-btn-secondary">
+                    <span>I Have a Question</span>
+                    <span>&rarr;</span>
+                </a>
+            </div>
+
+            <!-- Quantitative & Philosophical Anchor Ribbon -->
+            <div class="yc-hero-stat-ribbon">
+                <div class="yc-stat-item">
+                    <span class="yc-stat-num">6 Levels</span>
+                    <span class="yc-stat-label">Progressive Roots</span>
+                </div>
+                <div class="yc-stat-item">
+                    <span class="yc-stat-num">Tradition "Why"</span>
+                    <span class="yc-stat-label">Symbolic Decoding</span>
+                </div>
+                <div class="yc-stat-item">
+                    <span class="yc-stat-num">Lab &amp; Atlas</span>
+                    <span class="yc-stat-label">Interactive Inquiry</span>
+                </div>
+                <div class="yc-stat-item">
+                    <span class="yc-stat-num">0 Dogma</span>
+                    <span class="yc-stat-label">Reasoning &amp; Reverence</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================= -->
+    <!-- STICKY PILLAR QUICK-SWITCHER RAIL                            -->
+    <!-- ============================================================= -->
+    <nav class="yc-sticky-rail" aria-label="Youth Corner Pillars">
+        <div class="yc-rail-container">
+            <div class="yc-rail-pills">
+                <a href="#heritageTransmission" class="yc-rail-pill" style="border: 1px solid var(--yc-gold); background: rgba(196,144,0,0.12); font-weight: 700;">🔥 The Sacred Torch</a>
+                <a href="#curiosityStarter" class="yc-rail-pill">🧭 Start</a>
+                <a href="#pillarLearn" class="yc-rail-pill">🌱 01 Roots</a>
+                <a href="#pillarUnravel" class="yc-rail-pill">🪔 02 Why Do We?</a>
+                <a href="#pillarApply" class="yc-rail-pill">🧭 03 Life Apply</a>
+                <a href="#pillarExperience" class="yc-rail-pill">🔬 04 Lab</a>
+                <a href="#heritageDialogue" class="yc-rail-pill">🕊️ 05 Dialogue</a>
+                <a href="#pillarConnect" class="yc-rail-pill">🤝 06 Community</a>
+            </div>
+            <div style="font-size: 0.82rem; color: var(--yc-text-muted); white-space: nowrap;">
+                Saved Insights: <strong id="savedDiscoveriesCount" style="color: var(--yc-saffron);">0</strong>
+            </div>
+        </div>
+    </nav>
+
+    <main class="yc-main-container">
+
+        <!-- ============================================================= -->
+        <!-- SECTION 02: WHERE WOULD YOU LIKE TO BEGIN?                    -->
+        <!-- ============================================================= -->
+        
+        <!-- ============================================================= -->
+        <!-- CORE PILLAR: THE SACRED TORCH (PRACTICE MANUALS FOR YOUTH)     -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="heritageTransmission" style="background: linear-gradient(180deg, rgba(196, 144, 0, 0.05) 0%, rgba(253, 251, 247, 0) 100%); border-radius: 20px; padding: 48px 32px; border: 1.5px solid rgba(196, 144, 0, 0.28); margin-bottom: 50px;">
+            <div class="yc-section-header-wrap" style="text-align: center; margin-bottom: 36px;">
+                <span class="yc-section-tag" style="background: rgba(196, 144, 0, 0.15); color: var(--yc-saffron); font-weight: 800; letter-spacing: 2px;">THE SACRED TORCH &bull; PRACTICE MANUALS</span>
+                <h2 class="yc-section-title" style="font-size: 2.2rem; color: var(--yc-plum); margin: 12px 0 8px;">
+                    How to Practice When No One Taught You
+                </h2>
+                <p class="yc-section-sub" style="max-width: 820px; margin: 0 auto; color: var(--yc-muted-brown); font-size: 1.05rem; line-height: 1.68;">
+                    For generations, our grandparents performed sacred rituals with deep reverence. But somewhere along the way, the <em>"HOW"</em> became an unexplained routine, and the <em>"WHY"</em> was lost. Here are complete, in-depth step-by-step manuals to reclaim your heritage with full understanding.
+                </p>
+            </div>
+
+            <!-- Heritage Practice Cards Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+                {% if heritage and heritage.transmission_curriculum %}
+                {% for item in heritage.transmission_curriculum %}
+                <div class="yc-heritage-card" style="background: #FFFFFF; border-radius: 16px; border: 1.5px solid var(--yc-border-sacred); padding: 28px; box-shadow: 0 6px 20px rgba(30,18,30,0.04); transition: transform 0.25s ease, box-shadow 0.25s ease; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+                            <span style="font-size: 2.2rem;">{{ item.icon }}</span>
+                            <span style="font-size: 0.78rem; text-transform: uppercase; font-weight: 700; color: var(--yc-gold); background: rgba(196,144,0,0.1); padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px;">
+                                {{ item.read_time }}
+                            </span>
+                        </div>
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.35rem; color: var(--yc-plum); margin: 0 0 10px; line-height: 1.35;">
+                            {{ item.title }}
+                        </h3>
+                        
+                        <!-- Elder Perspective vs Youth Dilemma Pill -->
+                        <div style="background: rgba(245, 240, 232, 0.6); border-left: 3px solid var(--yc-gold); padding: 12px 14px; border-radius: 0 8px 8px 0; margin-bottom: 16px;">
+                            <div style="font-size: 0.82rem; color: var(--yc-saffron); font-weight: 700; margin-bottom: 4px;">🌿 The Elder's Act:</div>
+                            <div style="font-size: 0.86rem; color: var(--yc-brown-text); font-style: italic; line-height: 1.45; margin-bottom: 8px;">
+                                &ldquo;{{ item.elder_perspective }}&rdquo;
+                            </div>
+                            <div style="font-size: 0.82rem; color: #1E3D3D; font-weight: 700; margin-bottom: 4px;">❓ The Youth Dilemma:</div>
+                            <div style="font-size: 0.86rem; color: var(--yc-muted-brown); line-height: 1.45;">
+                                {{ item.youth_dilemma }}
+                            </div>
+                        </div>
+
+                        <!-- Core Reason Preview -->
+                        <div style="font-size: 0.88rem; color: var(--yc-brown-text); line-height: 1.55; margin-bottom: 18px;">
+                            <strong>Why It Matters:</strong> {{ item.the_full_reason[:150] }}...
+                        </div>
+                    </div>
+
+                    <!-- Collapsible Full Manual Drawer Button -->
+                    <div>
+                        <button type="button" class="yc-btn-primary" style="width: 100%; justify-content: center; padding: 10px 16px; font-size: 0.88rem;" onclick="toggleHeritageDrawer('{{ item.id }}', this)">
+                            <span>View Step-by-Step Manual</span>
+                            <span class="drawer-arrow">&darr;</span>
+                        </button>
+
+                        <!-- Hidden Detailed Drawer -->
+                        <div id="{{ item.id }}" class="yc-heritage-drawer" style="display: none; margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--yc-border-sacred);">
+                            <h4 style="font-family: 'Cinzel', serif; font-size: 0.95rem; color: var(--yc-saffron); margin-bottom: 12px; letter-spacing: 0.5px;">
+                                📜 The Complete Deep Reason
+                            </h4>
+                            <p style="font-size: 0.88rem; color: var(--yc-brown-text); line-height: 1.6; margin-bottom: 16px;">
+                                {{ item.the_full_reason }}
+                            </p>
+
+                            <h4 style="font-family: 'Cinzel', serif; font-size: 0.95rem; color: var(--yc-plum); margin-bottom: 12px; letter-spacing: 0.5px;">
+                                👣 Step-by-Step Practice Guide
+                            </h4>
+                            <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px;">
+                                {% for step in item.step_by_step_manual %}
+                                <div style="background: #FDFBF7; padding: 10px 12px; border-radius: 8px; border-left: 2.5px solid var(--yc-gold);">
+                                    <div style="font-weight: 700; font-size: 0.86rem; color: var(--yc-plum); margin-bottom: 3px;">{{ step.step }}</div>
+                                    <div style="font-size: 0.83rem; color: var(--yc-muted-brown); line-height: 1.45;">{{ step.detail }}</div>
+                                </div>
+                                {% endfor %}
+                            </div>
+
+                            <div style="background: rgba(211, 84, 0, 0.06); padding: 12px; border-radius: 8px; margin-bottom: 12px;">
+                                <div style="font-weight: 700; font-size: 0.84rem; color: var(--yc-saffron); margin-bottom: 4px;">⚠️ Common Misconceptions to Unlearn:</div>
+                                <ul style="margin: 0; padding-left: 18px; font-size: 0.82rem; color: var(--yc-brown-text); line-height: 1.45;">
+                                    {% for m in item.common_mistakes %}
+                                    <li>{{ m }}</li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+
+                            <div style="background: rgba(30, 61, 61, 0.06); padding: 12px; border-radius: 8px;">
+                                <div style="font-weight: 700; font-size: 0.84rem; color: var(--yc-teal); margin-bottom: 4px;">🌱 Modern Life Adaptation:</div>
+                                <div style="font-size: 0.83rem; color: var(--yc-brown-text); line-height: 1.45;">
+                                    {{ item.adapt_in_modern_life }}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
+        </section>
+
+        <section class="yc-section-block" id="curiosityStarter">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PERSONALIZED STARTING POINTS</span>
+                <h2 class="yc-section-title">Where Would You Like to Begin?</h2>
+                <p class="yc-section-sub">
+                    You don&rsquo;t have to know everything to begin. Select whatever reflects your natural curiosity right now:
+                </p>
+            </div>
+
+            <div class="yc-curiosity-grid">
+                <a href="#pillarLearn" class="yc-curiosity-card">
+                    <div>
+                        <span class="yc-curiosity-icon">🌱</span>
+                        <div class="yc-curiosity-prompt">"I am new to Sanatan Dharma and want the basics."</div>
+                        <p style="font-size: 0.88rem; color: var(--yc-text-muted); line-height: 1.5;">
+                            Start at Level 1 of The Roots curriculum to understand Dharma, Karma, and multiple divine forms.
+                        </p>
+                    </div>
+                    <div class="yc-curiosity-target">Jump to The Roots &darr;</div>
+                </a>
+
+                <a href="#pillarUnravel" class="yc-curiosity-card">
+                    <div>
+                        <span class="yc-curiosity-icon">🪔</span>
+                        <div class="yc-curiosity-prompt">"I see rituals at home and want to know why we do them."</div>
+                        <p style="font-size: 0.88rem; color: var(--yc-text-muted); line-height: 1.5;">
+                            Decode the psychological and symbolic meaning of lighting lamps, touching feet, and ringing bells.
+                        </p>
+                    </div>
+                    <div class="yc-curiosity-target">Explore "Why Do We?" &darr;</div>
+                </a>
+
+                <a href="#pillarApply" class="yc-curiosity-card">
+                    <div>
+                        <span class="yc-curiosity-icon">📚</span>
+                        <div class="yc-curiosity-prompt">"I am overwhelmed with exams, career, or overthinking."</div>
+                        <p style="font-size: 0.88rem; color: var(--yc-text-muted); line-height: 1.5;">
+                            Discover actionable mental frameworks from the Gita to overcome comparison, fear of failure, and anger.
+                        </p>
+                    </div>
+                    <div class="yc-curiosity-target">Apply Ancient Wisdom &darr;</div>
+                </a>
+
+                <a href="#pillarExperience" class="yc-curiosity-card">
+                    <div>
+                        <span class="yc-curiosity-icon">🔬</span>
+                        <div class="yc-curiosity-prompt">"I want to test myself with dilemmas and symbols."</div>
+                        <p style="font-size: 0.88rem; color: var(--yc-text-muted); line-height: 1.5;">
+                            Enter the Exploration Lab to make real ethical choices and decode sacred weapons and iconography.
+                        </p>
+                    </div>
+                    <div class="yc-curiosity-target">Enter The Lab &darr;</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 03: PILLAR 01 — LEARN (THE ROOTS CURRICULUM)          -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="pillarLearn">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 01 · LEARN</span>
+                <h2 class="yc-section-title">The Roots: A Journey into Sanatan Dharma</h2>
+                <p class="yc-section-sub">
+                    A thoughtfully structured, progressive curriculum across six levels. From foundational definitions to living Dharmic mastery in the modern world.
+                </p>
+            </div>
+
+            <div class="yc-curriculum-container">
+                <div class="yc-level-accordion">
+                    {% for lvl in curriculum.levels %}
+                    <div class="yc-level-card {% if loop.first %}open{% endif %}">
+                        <div class="yc-level-header" onclick="toggleLevelAccordion(this)">
+                            <div>
+                                <div class="yc-level-meta">
+                                    <span class="yc-level-badge">Level {{ lvl.level }}</span>
+                                    <span style="font-size: 0.8rem; color: var(--yc-saffron); font-weight: 700;">{{ lvl.badge }}</span>
+                                </div>
+                                <h3 class="yc-level-title">{{ lvl.title }}</h3>
+                                <div class="yc-level-focus">{{ lvl.focus }}</div>
+                            </div>
+                            <div class="yc-level-toggle-icon">▼</div>
+                        </div>
+
+                        <div class="yc-level-lessons-wrap">
+                            <div class="yc-lessons-grid">
+                                {% for lsn in lvl.lessons %}
+                                <article class="yc-lesson-card-item">
+                                    <div>
+                                        <div style="font-size: 0.76rem; color: var(--yc-saffron); font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">
+                                            ⏱ {{ lsn.read_time }} Read &bull; Level {{ lsn.level }}
+                                        </div>
+                                        <h4 class="yc-lesson-card-title">{{ lsn.title }}</h4>
+                                        <p class="yc-lesson-card-summary">{{ lsn.summary }}</p>
+                                    </div>
+                                    <div class="yc-lesson-card-footer">
+                                        <span class="yc-lesson-time">Curiosity &bull; Depth &bull; Life</span>
+                                        <a href="/youth/lesson/{{ lsn.slug }}" class="yc-btn-read-lesson">
+                                            Start Lesson &rarr;
+                                        </a>
+                                    </div>
+                                </article>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 04: PILLAR 02 — UNRAVEL (TRADITION EXPLORER)          -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="pillarUnravel">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 02 · UNRAVEL</span>
+                <h2 class="yc-section-title">Why Do We? Discover the Meaning Behind Traditions</h2>
+                <p class="yc-section-sub">
+                    You have seen your family perform sacred customs for years. Move past blind obedience and uncover the deep psychological, philosophical, and scientific reasoning behind them.
+                </p>
+            </div>
+
+            <div class="yc-tradition-cards-grid">
+                {% for t in curriculum.traditions %}
+                <div class="yc-tradition-card">
+                    <div>
+                        <span class="yc-tradition-cat-tag">{{ t.category }}</span>
+                        <h3 class="yc-tradition-title">{{ t.icon }} {{ t.title }}</h3>
+                        <p class="yc-tradition-summary">{{ t.summary }}</p>
+
+                        <!-- Collapsible Deep Meaning Reveal -->
+                        <div id="tradition-reveal-{{ t.id }}" class="yc-tradition-reveal-body">
+                            <div style="margin-bottom: 10px;">
+                                <strong>✦ What Actually Happens:</strong> {{ t.what_happens }}
+                            </div>
+                            <div style="margin-bottom: 10px;">
+                                <strong>✦ Deeper Philosophical Meaning:</strong> {{ t.deeper_symbolism }}
+                            </div>
+                            <div style="color: var(--yc-saffron); margin-bottom: 6px;">
+                                <strong>💡 Everyday Value:</strong> {{ t.modern_relevance }}
+                            </div>
+                            <div style="font-size: 0.82rem; font-style: italic; color: #735933;">
+                                📜 {{ t.scriptural_reference }}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="yc-tradition-actions">
+                        <button type="button" class="yc-btn-unravel-toggle" onclick="toggleTraditionReveal('{{ t.id }}', this)">
+                            Discover The "Why" &darr;
+                        </button>
+                        <a href="/festivals" class="yc-context-link" style="font-size: 0.8rem;">
+                            View in Festival Companion &rarr;
+                        </a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 05: PILLAR 03 — APPLY (ANCIENT WISDOM, REAL LIFE)     -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="pillarApply">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 03 · APPLY</span>
+                <h2 class="yc-section-title">Ancient Wisdom for the Life We Actually Live</h2>
+                <p class="yc-section-sub">
+                    Dharmic wisdom is not abstract theory. It is a psychological toolkit to conquer the specific friction points of modern student and young adult life.
+                </p>
+            </div>
+
+            <div class="yc-apply-grid">
+                {% for app_item in curriculum.life_applications %}
+                <div class="yc-apply-card">
+                    <div>
+                        <span class="yc-apply-dharmic-tag">{{ app_item.dharmic_concept }}</span>
+                        <h3 class="yc-apply-title">{{ app_item.icon }} {{ app_item.title }}</h3>
+                        
+                        <div class="yc-apply-situation-box">
+                            <strong>The Situation:</strong> &ldquo;{{ app_item.situation }}&rdquo;
+                        </div>
+
+                        <p style="font-size: 0.92rem; color: var(--yc-text-muted); line-height: 1.6; margin-bottom: 12px;">
+                            <strong>What Is Happening:</strong> {{ app_item.psychological_breakdown }}
+                        </p>
+
+                        <p style="font-size: 0.92rem; color: var(--yc-text-dark); line-height: 1.65; margin-bottom: 14px;">
+                            <strong>The Teaching:</strong> {{ app_item.wisdom_explanation }}
+                        </p>
+
+                        <div style="font-size: 0.88rem; font-weight: 700; color: var(--yc-plum);">Practical Steps Today:</div>
+                        <ul class="yc-apply-steps-list">
+                            {% for step in app_item.practical_steps %}
+                            <li>{{ step }}</li>
+                            {% endfor %}
+                        </ul>
+
+                        <div class="yc-apply-experiment-banner">
+                            <strong>🧪 Try This Micro-Experiment:</strong> {{ app_item.micro_experiment }}
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 18px; border-top: 1px solid #F0ECE4; padding-top: 14px; display: flex; justify-content: space-between; align-items: center;">
+                        <a href="/scriptures" class="yc-context-link" style="font-size: 0.82rem;">Read in Gita &rarr;</a>
+                        <a href="/chat" class="yc-btn-read-lesson" style="background: var(--yc-saffron);">Discuss With Guide &rarr;</a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 06: PILLAR 04 — DISCOVER (THE WISDOM ATLAS)           -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="pillarDiscover">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 04 · DISCOVER</span>
+                <h2 class="yc-section-title">The Wisdom Atlas: Interconnected Knowledge</h2>
+                <p class="yc-section-sub">
+                    Sanatan Dharma is not a linear list of rules; it is an interconnected ecosystem. Select any node to discover its relationships across concepts, scriptures, and divine ideals.
+                </p>
+            </div>
+
+            <div class="yc-atlas-container">
+                <div class="yc-atlas-controls">
+                    <div class="yc-atlas-filter-pills">
+                        <button type="button" class="yc-atlas-pill active" onclick="filterAtlasCategory('all', this)">All Domains (8)</button>
+                        <button type="button" class="yc-atlas-pill" onclick="filterAtlasCategory('Concept', this)">Concepts</button>
+                        <button type="button" class="yc-atlas-pill" onclick="filterAtlasCategory('Philosophy', this)">Philosophy</button>
+                        <button type="button" class="yc-atlas-pill" onclick="filterAtlasCategory('Scripture', this)">Scriptures</button>
+                        <button type="button" class="yc-atlas-pill" onclick="filterAtlasCategory('Divine', this)">Divine</button>
+                        <button type="button" class="yc-atlas-pill" onclick="filterAtlasCategory('Value', this)">Values</button>
+                    </div>
+                    <span style="font-size: 0.82rem; color: var(--yc-text-muted);">Click any card to reveal its trail 🔗</span>
+                </div>
+
+                <div class="yc-atlas-nodes-grid" id="atlasNodesContainer">
+                    {% for node in curriculum.wisdom_atlas.nodes %}
+                    <div class="yc-atlas-node-card" 
+                         id="atlas-node-{{ node.id }}"
+                         data-category="{{ node.category }}"
+                         data-label="{{ node.label }}"
+                         data-summary="{{ node.summary }}"
+                         data-connections="{{ node.connections|join(',') }}"
+                         onclick="selectAtlasNode('{{ node.id }}', this)">
+                        <span class="yc-atlas-node-cat">{{ node.category }}</span>
+                        <h4 class="yc-atlas-node-name">{{ node.label }}</h4>
+                        <p class="yc-atlas-node-summary">{{ node.summary }}</p>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Dynamic Connection Trail Panel -->
+                <div id="atlasTrailPanel" class="yc-atlas-trail-panel">
+                    <h4 id="atlasTrailTitle" style="font-family: 'Playfair Display', serif; color: var(--yc-plum); margin-bottom: 8px;"></h4>
+                    <div style="font-size: 0.88rem; color: var(--yc-text-muted); margin-bottom: 10px;">Direct Conceptual Bridges:</div>
+                    <div id="atlasTrailLinks" style="display: flex; gap: 8px; flex-wrap: wrap;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 07: PILLAR 05 — EXPERIENCE (EXPLORATION LAB)          -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="pillarExperience">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 05 · EXPERIENCE</span>
+                <h2 class="yc-section-title">The Exploration Lab: Interactive Dilemmas</h2>
+                <p class="yc-section-sub">
+                    True learning happens through participation. Face real ethical situations, decode sacred visual symbols, and distinguish verified truth from popular myths.
+                </p>
+            </div>
+
+            <div class="yc-lab-grid">
+                <!-- Dilemma Simulator -->
+                {% for d in curriculum.exploration_lab.dilemmas %}
+                <div class="yc-lab-card">
+                    <span class="yc-section-tag">ETHICAL DILEMMA SIMULATOR</span>
+                    <h3 style="font-family: 'Playfair Display', serif; color: var(--yc-plum); font-size: 1.25rem; margin-bottom: 10px;">{{ d.title }}</h3>
+                    <p style="font-size: 0.92rem; color: var(--yc-text-dark); line-height: 1.6; margin-bottom: 16px;">
+                        {{ d.scenario }}
+                    </p>
+
+                    <div style="font-size: 0.85rem; font-weight: 700; color: var(--yc-plum); margin-bottom: 8px;">What would you do?</div>
+                    {% for opt in d.options %}
+                    <button type="button" 
+                            class="yc-dilemma-option-btn" 
+                            data-analysis="{{ opt.analysis }}"
+                            data-insight="{{ opt.dharmic_insight }}"
+                            onclick="selectDilemmaOption('{{ d.id }}', {{ loop.index }}, this)">
+                        {{ opt.label }}
+                    </button>
+                    {% endfor %}
+
+                    <div id="dilemma-feedback-{{ d.id }}" class="yc-dilemma-feedback-box">
+                        <div style="margin-bottom: 6px;"><strong>Mindset Analysis:</strong> <span id="dilemma-analysis-{{ d.id }}"></span></div>
+                        <div style="color: var(--yc-saffron);"><strong>Dharmic Perspective:</strong> <span id="dilemma-insight-{{ d.id }}"></span></div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- Decode The Symbol Showcase -->
+            <div style="margin-top: 30px;">
+                <div class="yc-lab-card">
+                    <span class="yc-section-tag">DECODE THE SACRED SYMBOL</span>
+                    <h3 style="font-family: 'Playfair Display', serif; color: var(--yc-plum); font-size: 1.3rem; margin-bottom: 8px;">
+                        🔱 The Trishula (Trident) of Lord Shiva
+                    </h3>
+                    <p style="font-size: 0.92rem; color: var(--yc-text-muted); line-height: 1.6; margin-bottom: 16px;">
+                        Why does Lord Shiva always hold a three-pronged weapon? Peel back the three levels of spiritual and cognitive meaning:
+                    </p>
+
+                    <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px;">
+                        <div id="symbol-shiva-trishula-layer-1" style="background: var(--yc-parchment); border-left: 3px solid var(--yc-gold); padding: 12px 14px; font-size: 0.88rem;">
+                            <strong>Layer 1: The Three Gunas</strong> — Sattva (purity), Rajas (passion), and Tamas (inertia).
+                        </div>
+                        <div id="symbol-shiva-trishula-layer-2" style="display: none; background: var(--yc-parchment); border-left: 3px solid var(--yc-gold); padding: 12px 14px; font-size: 0.88rem;">
+                            <strong>Layer 2: The Cosmic Triad</strong> — Past, Present, and Future; Creation, Sustenance, and Dissolution.
+                        </div>
+                        <div id="symbol-shiva-trishula-layer-3" style="display: none; background: #FAF5EB; border-left: 3px solid var(--yc-saffron); padding: 12px 14px; font-size: 0.88rem;">
+                            <strong>Layer 3: The Sovereign Self</strong> — Shiva grasps the Trishula at the center stem, demonstrating that enlightened consciousness rules over all three forces rather than being dragged by them.
+                        </div>
+                    </div>
+
+                    <button type="button" class="yc-btn-read-lesson" onclick="revealSymbolLayer('shiva-trishula', 2, this)">
+                        Explore Layer 2 &darr;
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 08: PILLAR 06 — CONNECT (WISDOM WITHOUT AGE)          -->
+        <!-- ============================================================= -->
+        
+        <!-- ============================================================= -->
+        <!-- CORE PILLAR: ELDER-YOUTH DIALOGUE EXCHANGE                     -->
+        <!-- ============================================================= -->
+        <section class="yc-section-block" id="heritageDialogue" style="background: #FFFFFF; border-radius: 20px; padding: 48px 32px; border: 1.5px solid var(--yc-border-sacred); margin-bottom: 50px; box-shadow: 0 4px 20px rgba(30,18,30,0.03);">
+            <div class="yc-section-header-wrap" style="text-align: center; margin-bottom: 36px;">
+                <span class="yc-section-tag" style="background: rgba(30, 61, 61, 0.1); color: var(--yc-teal); font-weight: 800; letter-spacing: 2px;">HONEST CONVERSATIONS</span>
+                <h2 class="yc-section-title" style="font-size: 2.2rem; color: var(--yc-plum); margin: 12px 0 8px;">
+                    Questions We Were Afraid to Ask Our Elders
+                </h2>
+                <p class="yc-section-sub" style="max-width: 820px; margin: 0 auto; color: var(--yc-muted-brown); font-size: 1.05rem; line-height: 1.68;">
+                    Growing up, we heard rules: <em>"Don't touch books with your feet," "Don't wash hair on Tuesdays," "Perform Tarpan for ancestors."</em> Often, questioning them felt disrespectful. Here are honest, compassionate explanations bridging tradition with modern logic.
+                </p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 20px; max-width: 900px; margin: 0 auto;">
+                {% if heritage and heritage.interactive_dialogue_exchange %}
+                {% for d in heritage.interactive_dialogue_exchange %}
+                <div class="yc-dialogue-card" style="background: #FDFBF7; border: 1.5px solid var(--yc-border-sacred); border-radius: 14px; padding: 22px 24px; transition: border-color 0.2s ease;">
+                    <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 12px;">
+                        <span style="background: var(--yc-saffron); color: white; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: bold; flex-shrink: 0;">Q</span>
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--yc-plum); margin: 0; line-height: 1.4;">
+                            {{ d.youth_question }}
+                        </h3>
+                    </div>
+                    
+                    <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 12px; padding-left: 42px;">
+                        <div>
+                            <div style="font-size: 0.82rem; color: var(--yc-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px;">
+                                🕊️ The Elder's Loving Explanation:
+                            </div>
+                            <p style="font-size: 0.92rem; color: var(--yc-brown-text); line-height: 1.6; margin: 0 0 10px;">
+                                {{ d.elder_explanation }}
+                            </p>
+                            <div style="background: rgba(196,144,0,0.08); border-left: 2px solid var(--yc-gold); padding: 8px 12px; border-radius: 0 6px 6px 0; font-size: 0.85rem; color: var(--yc-muted-brown);">
+                                <strong>How to adapt today:</strong> {{ d.everyday_application }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
+        </section>
+
+        <section class="yc-section-block" id="pillarConnect">
+            <div class="yc-section-header-wrap">
+                <span class="yc-section-tag">PILLAR 06 · CONNECT</span>
+                <h2 class="yc-section-title">Wisdom Without Age: The Intergenerational Bridge</h2>
+                <p class="yc-section-sub">
+                    Elders carry memories, resilience, and unwritten traditions. Youth carry honest questions and forward drive. This is our two-way circle of mutual learning.
+                </p>
+            </div>
+
+            <div class="yc-bridge-container">
+                <div class="yc-bridge-grid" style="grid-template-columns: 1fr; max-width: 760px; margin: 0 auto;">
+                    <!-- Ask Someone Older Submission Form -->
+                    <div>
+                        <h3 style="font-family: 'Playfair Display', serif; color: var(--yc-plum); font-size: 1.35rem; margin-bottom: 14px; text-align: center;">
+                            🕊️ What We Never Felt Safe to Ask
+                        </h3>
+                        <form class="yc-ask-form" onsubmit="handleAskSubmit(event)">
+                            <p style="font-size: 0.88rem; color: var(--yc-text-muted); line-height: 1.5; margin-bottom: 12px;">
+                                Submit a question you have always wondered about our customs, family practices, or spirituality.
+                            </p>
+                            <textarea id="askQuestionText" class="yc-ask-textarea" placeholder="E.g., Why do we fast on specific days? How did you handle life before smartphones?" required></textarea>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+                                <select id="askCategorySelect" style="padding: 8px 12px; border-radius: 6px; border: 1px solid var(--yc-border); font-size: 0.84rem;">
+                                    <option value="Traditions">Traditions &amp; Rituals</option>
+                                    <option value="Life Experience">Endurance &amp; Life Lessons</option>
+                                    <option value="Scriptures">Philosophy &amp; Deities</option>
+                                </select>
+                                <button type="submit" class="yc-btn-primary" style="padding: 10px 22px; font-size: 0.88rem;">
+                                    Submit Question &rarr;
+                                </button>
+                            </div>
+                            <div id="askStatusMsg" style="display: none; margin-top: 12px; font-size: 0.86rem; color: #1E6B38;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- Real Elder-Youth Community Wisdom Exchange -->
+            <div style="margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--yc-border-sacred);">
+                <div style="text-align: center; margin-bottom: 24px;">
+                    <span style="font-size: 0.78rem; font-weight: 800; color: var(--yc-gold); text-transform: uppercase; letter-spacing: 1.5px;">LIVE COMMUNITY CIRCLE</span>
+                    <h3 style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--yc-plum); margin: 6px 0;">Real Conversations Between Generations</h3>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
+                    {% if heritage and heritage.elder_youth_community_board %}
+                    {% for post in heritage.elder_youth_community_board %}
+                    <div style="background: #FFFFFF; border: 1.5px solid var(--yc-border-sacred); border-radius: 12px; padding: 20px; box-shadow: 0 4px 14px rgba(30,18,30,0.03);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span style="font-size: 0.85rem; font-weight: 700; color: var(--yc-plum);">{{ post.topic }}</span>
+                            <span style="font-size: 0.75rem; color: var(--yc-saffron); font-weight: 600;">{{ post.author_youth }}</span>
+                        </div>
+                        <p style="font-size: 0.86rem; color: var(--yc-muted-brown); font-style: italic; margin-bottom: 12px; line-height: 1.45;">
+                            &ldquo;{{ post.question }}&rdquo;
+                        </p>
+                        <div style="background: rgba(245, 240, 232, 0.7); border-left: 3px solid var(--yc-gold); padding: 12px; border-radius: 0 8px 8px 0; font-size: 0.86rem; color: var(--yc-brown-text); line-height: 1.5;">
+                            {{ post.elder_response }}
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 09: SAVED DISCOVERIES & DASHBOARD INTEGRATION          -->
+        <!-- ============================================================= -->
+        <section class="yc-saved-tray">
+            <div>
+                <h4 style="font-family: 'Playfair Display', serif; color: var(--yc-plum); font-size: 1.15rem; margin-bottom: 4px;">
+                    🌱 Your Personal Learning Continuity
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--yc-text-muted); margin: 0;">
+                    Your lesson progress, decoded symbols, and dilemmas are stored privately in your browser and synced with your Spiritual Growth Dashboard.
+                </p>
+            </div>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="/dashboard" class="yc-btn-primary" style="padding: 9px 20px; font-size: 0.86rem;">
+                    View Growth Dashboard &rarr;
+                </a>
+                <a href="/daily-shloka" class="yc-btn-secondary" style="color: var(--yc-plum) !important; border-color: var(--yc-border); padding: 9px 20px; font-size: 0.86rem;">
+                    Today's Divine Shloka &rarr;
+                </a>
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- SECTION 10: INSPIRING EDITORIAL CLOSING                        -->
+        <!-- ============================================================= -->
+        <section class="yc-closing-banner">
+            <div class="yc-closing-container">
+                <span class="yc-section-tag">THE ETERNAL FLAME</span>
+                <h2 class="yc-closing-heading">
+                    Wisdom was never meant to stop with one generation.
+                </h2>
+                <p class="yc-closing-quote">
+                    &ldquo;It was meant to be understood, questioned, lived, and passed forward. You don&rsquo;t have to know everything to begin—you only have to be curious enough to ask.&rdquo;
+                </p>
+                <div class="yc-closing-links">
+                    <a href="/scriptures" class="yc-btn-primary">Explore Bhagavad Gita &rarr;</a>
+                    <a href="/chat" class="yc-btn-secondary" style="color: var(--yc-plum) !important; border-color: var(--yc-plum);">Ask Spiritual Guide &rarr;</a>
+                    <a href="#curiosityStarter" class="yc-btn-secondary" style="color: var(--yc-plum) !important; border-color: var(--yc-border);">Back to Top &uarr;</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Professional Brand Footer -->
+    <footer class="brand-footer">
+        <div class="brand-footer-container">
+            <div class="brand-footer-top">
+                <div class="footer-brand-col">
+                    <a href="/" class="footer-logo-link">
+                        <img src="/static/images/logo.svg" alt="Adhyatma Manthan Logo" class="footer-logo-img">
+                    </a>
+                    <p class="footer-mission-text">
+                        Exploring timeless Sanatan Dharma wisdom through spiritual guidance, sacred teachings, and mindful daily practices.
+                    </p>
+                    <div class="footer-brand-badge">
+                        <span>✦ Pure Knowledge &bull; Timeless Peace</span>
+                    </div>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="/scriptures">Explore the Bhagavad Gita</a></li>
+                        <li><a href="/library">Shloka Library</a></li>
+                        <li><a href="/daily-shloka">Today's Daily Shloka</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Practices</h4>
+                    <ul>
+                        <li><a href="/audio">Audio &amp; Meditation</a></li>
+                        <li><a href="/youth">Youth Corner</a></li>
+                        <li><a href="/festivals">Festival Companion</a></li>
+                        <li><a href="/dashboard">Growth Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="/chat">Spiritual Guide</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="brand-footer-bottom">
+                <div class="footer-blessing-signature">
+                    Sarve Bhavantu Sukhinah &mdash; May all beings be happy.
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2026 Adhyatma Manthan. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+    <script src="/static/js/youth.js"></script>
+</body>
+</html>

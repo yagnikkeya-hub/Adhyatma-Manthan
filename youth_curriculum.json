@@ -1,0 +1,1009 @@
+{
+  "pillars": [
+    {
+      "id": "learn",
+      "number": "01",
+      "name": "LEARN",
+      "tagline": "The Roots: A Progressive Curriculum into Sanatan Dharma",
+      "icon": "🌱",
+      "description": "A structured, progressive educational journey across 6 levels—from foundational definitions to living Dharmic wisdom."
+    },
+    {
+      "id": "unravel",
+      "number": "02",
+      "name": "UNRAVEL",
+      "tagline": "Why Do We? Discover the Meaning Behind Our Traditions",
+      "icon": "🪔",
+      "description": "Move beyond blind customs. Discover the scientific, philosophical, historical and symbolic reasons behind sacred rituals."
+    },
+    {
+      "id": "apply",
+      "number": "03",
+      "name": "APPLY",
+      "tagline": "Ancient Wisdom for the Life We Actually Live",
+      "icon": "🧭",
+      "description": "Practical frameworks for modern college and work pressures: beating overthinking, exam anxiety, comparison, and heartbreak."
+    },
+    {
+      "id": "discover",
+      "number": "04",
+      "name": "DISCOVER",
+      "tagline": "The Wisdom Atlas: An Interconnected Knowledge Map",
+      "icon": "🗺️",
+      "description": "Explore non-linear relationships across Concepts, Scriptures, Divine Forms, Values, and Philosophy with dynamic trails."
+    },
+    {
+      "id": "experience",
+      "number": "05",
+      "name": "EXPERIENCE",
+      "tagline": "The Exploration Lab: Interactive Dilemmas & Symbols",
+      "icon": "🔬",
+      "description": "Interactive learning experiments: 'What Would You Do?' ethical dilemmas, 'Decode the Symbol', and Myth vs Reality tests."
+    },
+    {
+      "id": "connect",
+      "number": "06",
+      "name": "CONNECT",
+      "tagline": "Wisdom Without Age: Intergenerational Bridge",
+      "icon": "🤝",
+      "description": "A sacred two-way exchange: ask questions you never felt safe asking, share family heritage, and preserve elder insights."
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "title": "Begin With Understanding",
+      "badge": "Foundations",
+      "focus": "Demystifying basic terms: Sanatan, Dharma, spirituality vs religion, and the multiple facets of God.",
+      "lessons": [
+        {
+          "slug": "what-is-sanatan-dharma",
+          "title": "What is Sanatan Dharma? Why 'Eternal Flow' is Not Just a Religion",
+          "read_time": "7 min",
+          "level": 1,
+          "summary": "Understand why Sanatan Dharma is a living cosmic order (Rta), how it differs from dogmatic belief systems, and why questioning is welcomed.",
+          "curiosity_hook": "Have you ever wondered why Hinduism has no single founder, no single book, and no single rigid path?",
+          "key_concepts": [
+            "Sanatan (Eternal/Ageless)",
+            "Dharma (That which sustains)",
+            "Rta (Cosmic Order)",
+            "Inquiry (Jijnasa)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Sanātana",
+              "meaning": "That which has no absolute chronological origin and no end; timeless truth."
+            },
+            {
+              "term": "Dharma",
+              "meaning": "Derived from root 'Dhr' (धृ) — meaning to support, sustain, or uphold harmony."
+            },
+            {
+              "term": "Jijñāsā",
+              "meaning": "The sincere, reverent desire to enquire into the truth of existence."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. The Linguistic and Cosmic Origin",
+              "body": "The word 'Sanatan' means timeless, continuous, and untouched by temporal decay. In classical thought, it refers to intrinsic principles of reality—just as gravity operated before humans gave it a name, the laws governing conscious awareness, moral reciprocity, and inner balance have always existed.\n\nDharma comes from the Sanskrit root 'Dhr' (धृ), meaning 'to uphold' or 'that which sustains life'. Therefore, Sanatan Dharma translates faithfully to 'the eternal order that sustains conscious harmony in the universe'."
+            },
+            {
+              "heading": "2. Why Dharma is Radically Different from 'Religion'",
+              "body": "In Western philosophy, 'religion' often signifies a bound creed requiring assent to a historical prophet, a singular ecclesiastical authority, and a single book. Those who do not agree are sometimes viewed as outsiders.\n\nDharma makes no such demand. It recognizes that reality is multi-dimensional. A doctor's Dharma is healing; a student's Dharma is learning; fire's Dharma is heat. It is a contextual ethical navigation system, not a command from above enforced by divine fear."
+            },
+            {
+              "heading": "3. The Threefold Framework: Religion, Philosophy & Spirituality",
+              "body": "To build clarity, understand three concentric circles:\n• Outer Circle (Customs/Rituals): Lighting a lamp, wearing sacred threads, cultural festivals.\n• Middle Circle (Darshana/Philosophy): Rational enquiry into consciousness, causality (Karma), epistemology, and existence.\n• Core Circle (Adhyatma/Spirituality): Your direct personal transformation, emotional stillness, and realization of the Divine within."
+            },
+            {
+              "heading": "4. Why Are There So Many Gods and Goddesses?",
+              "body": "The famous Rigvedic maxim declares: 'Ekam Sat Vipra Bahudha Vadanti' (Truth is One; the wise express it in many ways - Rigveda 1.164.46).\n\nThink of white sunlight passing through a prism. It splits into radiant colors—sapphire, amber, emerald, ruby. The light is one, but the manifestations are varied. Shiva represents unshakeable ascetic stillness; Saraswati represents creative intellect; Durga embodies fierce protective righteousness. You connect with the facet of divinity that mirrors your spiritual temperament."
+            }
+          ],
+          "practical_takeaway": "Stop feeling guilty about having doubts. Sanatan Dharma honors your intellect. Whenever someone tells you to accept a superstition out of fear, remember that the Upanishads begin with students asking fearless questions.",
+          "reflection_question": "What is one belief or ritual you have participated in without knowing its true purpose? What changes when you understand the 'Why'?",
+          "connected_links": [
+            {
+              "label": "Explore Gita's view on Divine Forms",
+              "url": "/scriptures"
+            },
+            {
+              "label": "Try the 2-Minute Calming Om Audio",
+              "url": "/audio"
+            }
+          ]
+        },
+        {
+          "slug": "understanding-dharma-karma",
+          "title": "Dharma & Karma: The Mathematics of Consequence and Duty",
+          "read_time": "8 min",
+          "level": 1,
+          "summary": "Untangle the misunderstood law of Karma from fatalism, and discover how Dharma provides an everyday compass for modern decision-making.",
+          "curiosity_hook": "Does Karma mean everything in your life is already scripted, or do you have absolute free will?",
+          "key_concepts": [
+            "Karma (Cause & Effect)",
+            "Free Will (Purushartha)",
+            "Sanchita & Prarabdha",
+            "Svadharma"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Karma",
+              "meaning": "Intentional action and the psychological/cosmic momentum it produces."
+            },
+            {
+              "term": "Svadharma",
+              "meaning": "One's unique duty aligned with personal talent, life stage, and ethical obligation."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. Karma is Not Retribution; It is Conservation of Energy",
+              "body": "Many people fear Karma as an angry cosmic policeman waiting to punish them. In reality, Karma is neutral cause-and-effect, like Newton's third law of motion applied to consciousness.\n\nEvery deliberate thought, word, and deed leaves a subtle mental impression called a 'Samskara'. When you act with kindness, your internal mental garden blooms with peace; when you act out of malice or deceit, your own mind becomes restless and suspicious."
+            },
+            {
+              "heading": "2. The Three Types of Karma",
+              "body": "Classical Vedanta breaks karma into a relatable farming analogy:\n• Sanchita Karma: The grain stored in the warehouse from past harvests (potential consequences).\n• Prarabdha Karma: The portion of grain taken out for today's cooking (your current circumstances, genetics, family, and era).\n• Kriyamana (Agami) Karma: The fresh seeds you sow right now with every choice. This is where your absolute free will lives!"
+            },
+            {
+              "heading": "3. Svadharma: Finding Your Authentic Path",
+              "body": "The Gita (3.35) famously states: 'Better is one's own duty though devoid of merit than the duty of another well performed.'\n\nComparing yourself to peers on LinkedIn or Instagram violates Svadharma. When you mimic someone else's life because it looks prestigious, your spirit remains unfulfilled. Discovering what you are authentically equipped to contribute to the world is your primary spiritual assignment."
+            }
+          ],
+          "practical_takeaway": "You cannot change the cards you were dealt today (Prarabdha), but you have 100% control over how you play your hand right now (Kriyamana).",
+          "reflection_question": "Think of a recent difficult choice. Was your decision guided by Svadharma (your authentic duty) or external social pressure?",
+          "connected_links": [
+            {
+              "label": "Read Gita Chapter 2 Shloka 47",
+              "url": "/scriptures"
+            },
+            {
+              "label": "Log your daily mindfulness in Dashboard",
+              "url": "/dashboard"
+            }
+          ]
+        },
+        {
+          "slug": "why-multiple-gods-explained",
+          "title": "Why Are There Many Gods and Goddesses in Hinduism?",
+          "summary": "Understanding infinite divine facets through the lens of one infinite consciousness (Brahman).",
+          "read_time": "7 min",
+          "badge": "Core Insight"
+        },
+        {
+          "slug": "dharma-vs-religion",
+          "title": "Why Dharma Is Not Equal to Western Religion",
+          "summary": "Discovering why Dharma means universal law, duty, and harmony rather than a rigid belief system.",
+          "read_time": "6 min",
+          "badge": "Linguistic Clarity"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "title": "The Fundamental Ideas",
+      "badge": "Core Philosophy",
+      "focus": "Interconnected concepts: Atman, Brahman, Maya, Moksha, and the 4 Purusharthas.",
+      "lessons": [
+        {
+          "slug": "atman-and-brahman",
+          "title": "Atman & Brahman: The Divine Spark and The Infinite Ocean",
+          "read_time": "9 min",
+          "level": 2,
+          "summary": "Explore the revolutionary Advaitic realization that your innermost awareness (Atman) is inseparable from the universal cosmic field (Brahman).",
+          "curiosity_hook": "Who are you when you strip away your name, college roll number, Instagram profile, and bodily anxieties?",
+          "key_concepts": [
+            "Atman (Pure Observer)",
+            "Brahman (Universal Field)",
+            "Maya (Projection)",
+            "Moksha (Liberation)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Ātman",
+              "meaning": "The unchanging, witness consciousness within each being."
+            },
+            {
+              "term": "Brahman",
+              "meaning": "The infinite, unmanifest reality that underlies all physical form."
+            },
+            {
+              "term": "Tat Tvam Asi",
+              "meaning": "'That Thou Art' (Chandogya Upanishad) — You are of that same divine nature."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. The Witness Consciousness Beyond the Ego",
+              "body": "When you say 'my phone', you know you are the owner, not the phone. When you say 'my hand', you are the experiencer, not the limb. Go deeper: when you say 'my thoughts' or 'my anger', who is observing the thought? The Upanishads identify this witness as Atman—indestructible, unconditioned, and radiant."
+            },
+            {
+              "heading": "2. Wave and Ocean: The Non-Dual Secret",
+              "body": "Imagine an ocean wave rising high. It might feel proud, and when it recedes, it might feel terrified of dying. Yet throughout its journey, it is nothing other than water. When the wave remembers its true nature, the fear of death vanishes. In the same way, the individual spark (Atman) and the supreme cosmic ocean (Brahman) are of one essence."
+            }
+          ],
+          "practical_takeaway": "When social anxiety or imposter syndrome strikes, remind yourself: 'My worth is not determined by external grades or opinions. At my core, I am pure, unblemished consciousness.'",
+          "reflection_question": "Can you sit in quiet observation for two minutes and watch your thoughts pass like clouds without identifying with them?",
+          "connected_links": [
+            {
+              "label": "Practise Conscious Breathing",
+              "url": "/audio"
+            },
+            {
+              "label": "Daily Reflection Shloka",
+              "url": "/daily-shloka"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "title": "The Knowledge & Scriptures",
+      "badge": "Scripture Literacy",
+      "focus": "A map of sacred literature: Shruti vs Smriti, Vedas, Upanishads, Itihasas, and Puranas.",
+      "lessons": [
+        {
+          "slug": "how-to-approach-hindu-scriptures",
+          "title": "How to Read Sacred Literature: Shruti, Smriti, and the Wisdom Hierarchy",
+          "read_time": "10 min",
+          "level": 3,
+          "summary": "Learn how ancient texts are organized, what is timeless vs what is contextual, and how to read scriptures with critical discernment.",
+          "curiosity_hook": "How do you know whether a quotation circulating on social media is authentic Vedic wisdom or a fabricated meme?",
+          "key_concepts": [
+            "Shruti (Revealed Wisdom)",
+            "Smriti (Contextual Memory)",
+            "Itihasa (Epic History)",
+            "Puranas (Allegorical Chronicles)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Śruti",
+              "meaning": "'That which is heard' — timeless ontological insights perceived in deep meditation (Vedas, Upanishads)."
+            },
+            {
+              "term": "Smṛti",
+              "meaning": "'That which is remembered' — social laws and texts that evolve with space, time, and civilization."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. Shruti vs Smriti: The Critical Distinction",
+              "body": "One of the greatest mistakes modern readers make is treating every ancient sentence with equal weight. Sanatan Dharma established an explicit hierarchy:\n• Shruti (The Vedas & Upanishads): Eternal, foundational metaphysical truths that never change.\n• Smriti: Social guidelines written for specific historical societies. If any Smriti contradicts Shruti or human compassion, it must be updated or abandoned!"
+            },
+            {
+              "heading": "2. The Epics: Ramayana and Mahabharata as Ethical Simulators",
+              "body": "The Itihasas are not fairy tales. They are deeply realistic case studies in human complexity. No character in the Mahabharata—except Krishna—is completely flawless. They show real people wrestling with duty, grief, promises, and the price of righteousness."
+            }
+          ],
+          "practical_takeaway": "Never accept a hateful or oppressive rule simply because someone claimed 'it is in our old books'. Always test teachings against the highest Shruti principle of Universal Oneness (Ekatvam) and Compassion (Ahimsa).",
+          "reflection_question": "Which ancient scripture or story has had the deepest impact on your personal values?",
+          "connected_links": [
+            {
+              "label": "Explore Bhagavad Gita Chapters",
+              "url": "/scriptures"
+            },
+            {
+              "label": "Browse Verified Shloka Library",
+              "url": "/library"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Understanding the Divine",
+      "badge": "Symbolism & Deities",
+      "focus": "Decoding manifestations, iconography, weapons, mounts (Vahanas), and cosmic energies.",
+      "lessons": [
+        {
+          "slug": "divine-symbolism-deities",
+          "title": "Why Do Deities Have Multiple Arms, Animal Mounts, and Weapons?",
+          "read_time": "8 min",
+          "level": 4,
+          "summary": "Discover how sacred iconography communicates multi-layered psychological and cosmic truths without needing written textbooks.",
+          "curiosity_hook": "Did ancient sculptors literally believe Gods had ten arms, or were they embedding visual algorithms into stone?",
+          "key_concepts": [
+            "Iconography (Murti Vigraha)",
+            "Cosmic Energies",
+            "Vahanas (Animal Mounts)",
+            "Weapons (Astras as Virtues)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Mūrti",
+              "meaning": "A tangible manifestation that allows consciousness to focus on formless infinity."
+            },
+            {
+              "term": "Vāhana",
+              "meaning": "The vehicle/mount representing base animal instincts subdued by higher wisdom."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. Multiple Arms as Infinite Capacity",
+              "body": "Human beings have two arms and limited capability. When a deity like Durga or Vishnu is depicted with four, eight, or ten arms, it symbolizes multidimensional capability operating simultaneously across the universe: creation, protection, destruction, grace, and knowledge."
+            },
+            {
+              "heading": "2. The Animals: Conquering Instincts",
+              "body": "Notice that deities do not kill their animal mounts—they ride them with grace:\n• Ganesha rides the Mooshaka (mouse): A mouse is restless, desires everything in sight, and nibbles in the dark (symbolizing the uncontrolled human ego). Ganesha rides the mouse, demonstrating that wisdom must steer restless desires.\n• Saraswati rides the Hamsa (swan): The mythic swan is said to separate milk from water, symbolizing intellectual discernment (Viveka) in a world filled with misinformation."
+            }
+          ],
+          "practical_takeaway": "When you visit a temple next time, look past the outer ornament and decode the visual language of the Murti as a mirror of your own highest potential.",
+          "reflection_question": "Which deity's qualities—courage, intellect, compassion, or detachment—do you most need in your current life stage?",
+          "connected_links": [
+            {
+              "label": "Explore Gods and Goddesses Directory",
+              "url": "/deities"
+            },
+            {
+              "label": "Ask Spiritual Guide a question",
+              "url": "/chat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Paths of Spiritual Understanding",
+      "badge": "The Four Yogas",
+      "focus": "Karma Yoga, Bhakti Yoga, Jnana Yoga, and Raja Yoga tailored to modern temperaments.",
+      "lessons": [
+        {
+          "slug": "the-four-yogas",
+          "title": "The Four Yogas: Finding Your Natural Spiritual Personality",
+          "read_time": "9 min",
+          "level": 5,
+          "summary": "Whether you are intellectual, emotional, action-driven, or meditative, discover the specific spiritual path engineered for your mind.",
+          "curiosity_hook": "What if sitting cross-legged for hours isn't the only way to meditate?",
+          "key_concepts": [
+            "Karma Yoga (Selfless Action)",
+            "Bhakti Yoga (Emotional Devotion)",
+            "Jnana Yoga (Rational Inquiry)",
+            "Raja Yoga (Mind Control)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Yoga",
+              "meaning": "Derived from 'Yuj' (युज्) — to unite individual awareness with the transcendent."
+            },
+            {
+              "term": "Niṣkāma Karma",
+              "meaning": "Action performed with 100% excellence, free from obsessive anxiety over personal reward."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. A Path for Every Human Temperament",
+              "body": "Swami Vivekananda taught that humanity is diverse: some people think primarily through the intellect; some feel through deep emotions; others need physical dynamic work. Sanatan Dharma does not force everyone into one mold."
+            },
+            {
+              "heading": "2. The Four Pathways",
+              "body": "• Jnana Yoga (The Path of the Intellect): For the rational, questioning mind. Uses rigorous philosophical inquiry ('Who am I?').\n• Bhakti Yoga (The Path of the Heart): Transforming emotional energy, love, and vulnerability into divine surrender.\n• Karma Yoga (The Path of Selfless Action): Treating your college studies, coding, or professional work as sacred Seva without burning out from greed.\n• Raja Yoga (The Path of Psycho-Physical Discipline): Patanjali's 8-limbed science of breath, posture, and deep meditative absorption."
+            }
+          ],
+          "practical_takeaway": "Your daily assignments and study hours can become high spiritual practice (Karma Yoga) if you give them your wholehearted attention without toxic panic over marks.",
+          "reflection_question": "Which of the four Yogas feels most natural to you right now: Action, Emotion, Inquiry, or Meditation?",
+          "connected_links": [
+            {
+              "label": "Explore Gita's Yoga Chapters",
+              "url": "/scriptures"
+            },
+            {
+              "label": "Pranayama Meditation Guide",
+              "url": "/audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "title": "Living the Wisdom",
+      "badge": "Everyday Mastery",
+      "focus": "Practicing Ahimsa, Satya, Titiksha, and Seva in digital society, college, and career.",
+      "lessons": [
+        {
+          "slug": "living-dharmic-values",
+          "title": "Everyday Heroism: Practicing Dharmic Virtues in a Noisy Digital World",
+          "read_time": "8 min",
+          "level": 6,
+          "summary": "How ancient virtues like Ahimsa (non-harm), Satya (truthfulness), and Titiksha (mental fortitude) become your strongest competitive advantage.",
+          "curiosity_hook": "How do you maintain patience and kindness when online culture celebrates toxicity and instant rage?",
+          "key_concepts": [
+            "Ahimsa in Speech",
+            "Satya (Truthfulness with Kindness)",
+            "Titiksha (Endurance)",
+            "Seva (Contribution)"
+          ],
+          "sanskrit_terms": [
+            {
+              "term": "Ahiṃsā",
+              "meaning": "Non-injury in thought, word, and deed; active universal goodwill."
+            },
+            {
+              "term": "Titikṣā",
+              "meaning": "The quiet endurance of inevitable dualities (praise/blame, heat/cold, success/failure) without lamentation."
+            }
+          ],
+          "content_sections": [
+            {
+              "heading": "1. Ahimsa Begins in Your Keyboard",
+              "body": "Ahimsa is not just abstaining from physical violence; the subtlest violence occurs through cyberbullying, backbiting, and harsh mocking comments. The Taittiriya Upanishad reminds us to speak truth that is beneficial, non-agitating, and truthful."
+            },
+            {
+              "heading": "2. Titiksha: Developing Emotional Teflon",
+              "body": "When someone criticizes you or you face an unfair setback, Titiksha is the ability to absorb the shock without immediately lashing out. It gives you the space between stimulus and response where true wisdom resides."
+            }
+          ],
+          "practical_takeaway": "For the next 24 hours, practice one discipline: before writing an angry reply or reacting, take three conscious breaths and ask: 'Is this truthful, is it necessary, and does it come from kindness?'",
+          "reflection_question": "What is one area of your life where practicing Titiksha (endurance without complaining) would immediately give you more peace?",
+          "connected_links": [
+            {
+              "label": "Track your Growth Habits",
+              "url": "/dashboard"
+            },
+            {
+              "label": "Explore Festival Companion",
+              "url": "/festivals"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "traditions": [
+    {
+      "id": "lighting-diya",
+      "title": "Why do we light an oil lamp (Diya)?",
+      "category": "Prayer & Worship",
+      "icon": "🪔",
+      "summary": "The cotton wick is the ego; the oil represents desires. When ignited by wisdom, light banishes inner ignorance.",
+      "what_happens": "An earthen or brass lamp filled with mustard oil, sesame oil, or ghee is lit with a cotton wick at sunrise, sunset, or before starting any auspicious endeavor.",
+      "deeper_symbolism": "Light is self-luminous and cannot be tainted by darkness. The oil represents our accumulated worldly desires (Vasanas), and the cotton wick represents our identified ego. When lit by the flame of spiritual knowledge (Jnana), the oil burns away, leaving only pure radiance. Furthermore, a single diya can light hundreds of others without diminishing its own flame, symbolizing the infinite sharing of wisdom.",
+      "modern_relevance": "Lighting a diya signals a psychological transition from external chaos to focused, serene contemplation.",
+      "scriptural_reference": "'Tamaso Ma Jyotir Gamaya' (Lead me from darkness unto light - Brihadaranyaka Upanishad 1.3.28)."
+    },
+    {
+      "id": "touching-feet",
+      "title": "Why do we touch the feet of our elders (Charan Sparsh)?",
+      "category": "Everyday Traditions",
+      "icon": "👣",
+      "summary": "An ancient science of bowing the ego to complete a circuit of humility, gratitude, and elder blessings.",
+      "what_happens": "A younger person bends forward, places both hands on the feet of parents, grandparents, or preceptors, and receives a blessing placed upon their head.",
+      "deeper_symbolism": "The human head represents intellectual pride and ego. Bending down to touch another's feet requires dropping your defenses and acknowledging that someone else has walked further, endured more, and given life to your journey. When the elder places their right palm on the crown of your head, a symbolic biological and spiritual circuit of goodwill (Ashirvad) is completed.",
+      "modern_relevance": "In an individualistic world obsessed with self-promotion, touching feet keeps you humble and anchored to your generational roots.",
+      "scriptural_reference": "'Abhivadana-shilasya nityam vriddhopasevinah...' (He who bows respectfully to elders gains longevity, wisdom, fame, and strength - Manusmriti 2.121)."
+    },
+    {
+      "id": "ringing-temple-bell",
+      "title": "Why do we ring bells in temples (Ghanta)?",
+      "category": "At the Temple",
+      "icon": "🔔",
+      "summary": "The metallic sound creates an acoustic resonance that synchronizes the left and right hemispheres of the brain.",
+      "what_happens": "Devotees strike the hanging bronze or bell-metal bell at the entrance of the temple sanctum before stepping forward.",
+      "deeper_symbolism": "Temple bells are crafted from specific alloys (including copper, zinc, nickel, and trace metals) designed to produce a sharp, sustained fundamental tone with an echo lasting 7 seconds. The sound wave pierces through scattered wandering thoughts, clearing the mind's inner noise and preparing the devotee for receptive silence. In symbolism, the sound represents the primordial vibration 'Om'.",
+      "modern_relevance": "An instant auditory reset button to disengage from street chatter and enter sacred presence.",
+      "scriptural_reference": "'Agamartham tu devanam gamanartham tu rakshasam...' (Rung to invoke divine qualities and dispel chaotic distractions)."
+    },
+    {
+      "id": "applying-tilak",
+      "title": "Why do we apply Tilak or Chandan on the forehead?",
+      "category": "Sacred Symbols",
+      "icon": "✨",
+      "summary": "Cooling the Ajna Chakra (seat of focus, intuition, and memory) with sandalwood or sacred ash.",
+      "what_happens": "Sandalwood paste, vermillion (Kumkum), or sacred ash (Vibhuti) is pressed onto the space between the eyebrows.",
+      "deeper_symbolism": "The center of the forehead corresponds anatomically to the prefrontal cortex and energetically to the Ajna Chakra ('the third eye'). Sandalwood (Chandan) has proven natural cooling properties that soothe the nervous system during stress. The circular or vertical mark constantly reminds the bearer to perceive reality through inner wisdom rather than mere physical sight.",
+      "modern_relevance": "A badge of mindfulness, clarity, and temperature regulation for your neural center.",
+      "scriptural_reference": "Associated with the Shiva and Vishnu traditions as an emblem of dedicated vision."
+    },
+    {
+      "id": "folding-hands-namaste",
+      "title": "Why do we greet with folded hands (Namaste / Namaskar)?",
+      "category": "Everyday Traditions",
+      "icon": "🙏",
+      "summary": "'I bow to the divine spark within you.' Recognizing spiritual equality across all beings.",
+      "what_happens": "Bringing both palms together at the heart center while gently inclining the head.",
+      "deeper_symbolism": "Namaste is derived from 'Namah' (not mine) and 'Te' (to you). It acknowledges: 'The divine light residing in my heart salutes the exact same divine light residing in yours.' Folding the two hands unites duality—active and passive, intellect and heart—signifying universal brotherhood and reverence.",
+      "modern_relevance": "A hygienic, deeply respectful greeting that destroys ego and recognizes the dignity of every person.",
+      "scriptural_reference": "Rooted in Vedic hospitality (Atithi Devo Bhava) and Upanishadic unity."
+    },
+    {
+      "id": "sacred-tulsi",
+      "title": "Why is the Tulsi (Holy Basil) plant revered in every courtyard?",
+      "category": "At Home",
+      "icon": "🌿",
+      "summary": "The queen of medicinal herbs that purifies domestic air, fosters immunity, and symbolizes devotion.",
+      "what_happens": "A Tulsi plant is grown in a central altar (Tulsi Vrindavan) in Indian homes, watered daily, and reverently circumambulated.",
+      "deeper_symbolism": "Tulsi (Ocimum sanctum) releases oxygen for up to 20 hours a day and possesses strong anti-bacterial and adaptogenic properties. In spiritual lore, Tulsi is Vrinda—an embodiment of unyielding devotion and purity. By honoring Tulsi daily, families maintain ecological reverence and access natural immunity at their doorstep.",
+      "modern_relevance": "Environmental consciousness and natural wellness built seamlessly into daily domestic life.",
+      "scriptural_reference": "Padma Purana and Skanda Purana praise Tulsi as the emblem of spiritual and physical purification."
+    },
+    {
+      "id": "tradition-footwear-mandir",
+      "title": "Why do we remove our shoes before entering a temple or home?",
+      "icon": "👞",
+      "symbolic_meaning": "Leaving the dirt, impurities, and ego of the outside world at the threshold.",
+      "scientific_rationale": "Shoes carry bacterial contaminants, toxins, and dust from public streets. Walking barefoot on clean marble or stone floors grounds the human electromagnetic field, stimulates acupressure points on the soles, and enhances sensory presence.",
+      "elder_wisdom": "A temple and home are sacred spaces of peace. Removing shoes is a conscious gesture of humility, declaring that external social status stays outside.",
+      "modern_action": "Remove your shoes mindfully at your front door and wash your feet. It creates an instant psychological separation between workday stress and home sanctuary."
+    },
+    {
+      "id": "tradition-copper-vessels",
+      "title": "Why do families store drinking water in copper vessels (Tamra Jal)?",
+      "icon": "🏺",
+      "symbolic_meaning": "Water is considered a conscious sacred element (Varuna) that absorbs purity.",
+      "scientific_rationale": "Modern microbiological studies verify the 'oligodynamic effect': storing water in copper for 8-12 hours naturally kills harmful microbes, diarrheagenic bacteria, and fungi. Copper is also an essential trace mineral that promotes collagen production, iron absorption, and thyroid balance.",
+      "elder_wisdom": "Our ancestors stored water in pure copper overnight and drank it first thing in the morning on an empty stomach (Ushapan) to cleanse the gut.",
+      "modern_action": "Keep an authentic copper flask or jug next to your bed. Fill it at night and drink a glass of fresh room-temperature copper water when you wake up."
+    },
+    {
+      "id": "tradition-pradakshina-clockwise",
+      "title": "Why do we walk clockwise around temples and sacred fires (Pradakshina)?",
+      "icon": "🔄",
+      "symbolic_meaning": "Keeping the sacred center of cosmic energy to our right (Dakshina) as the guiding axis of life.",
+      "scientific_rationale": "In the Northern Hemisphere, major energetic vortexes, celestial orbits (Earth around the Sun), and natural whirlpools move in a clockwise direction. Aligning human movement with this natural geometric pattern reduces mental discord and promotes meditative calmness.",
+      "elder_wisdom": "Walking in a circle reminds us: wealth, jobs, and worldly drama come and go, but the Divine Truth remains the steady center around which our life turns.",
+      "modern_action": "Whenever you do Pradakshina, put your smartphone away, take slow mindful steps, and keep your attention centered on inner peace."
+    },
+    {
+      "id": "tradition-red-mauli-thread",
+      "title": "Why do priests tie a red and yellow thread (Mauli / Kalava) on our wrists?",
+      "icon": "🧵",
+      "symbolic_meaning": "A sacred seal of protection (Raksha Sutra) and a visual pledge to live righteously.",
+      "scientific_rationale": "The human wrist contains major arterial pulses and acupressure points directly connected to the heart and thyroid glands. The gentle, consistent tactile pressure of the thread stimulates circulation and serves as an ongoing cognitive reminder to govern one's actions with self-control.",
+      "elder_wisdom": "When tied on the right wrist of men/unmarried women and the left wrist of married women, it carries the blessings of the three divine powers: Mahalakshmi, Mahasaraswati, and Mahakali.",
+      "modern_action": "Every time your eye catches the sacred thread on your wrist during a stressful day, take it as an anchor to speak truthfully and act calmly."
+    },
+    {
+      "id": "tradition-joining-hands-namaste",
+      "title": "Why do we fold both hands in 'Namaste' (Anjali Mudra) instead of handshakes?",
+      "icon": "🙏",
+      "symbolic_meaning": "'Nama-Ite' (I bow to the Divine consciousness residing within your heart).",
+      "scientific_rationale": "Joining both palms brings the nerve endings of all ten fingers together, which according to neuro-reflexology links the left and right hemispheres of the brain. It also eliminates bacterial and viral transmission through skin contact while radiating non-aggressive, respectful warmth.",
+      "elder_wisdom": "Folding hands acknowledges that you and the person in front of you are ultimately connected through the same universal soul (Atman).",
+      "modern_action": "Use Namaste with eye contact and a genuine smile when greeting friends, elders, or colleagues. It radiates poise and mutual respect."
+    },
+    {
+      "id": "tradition-rangoli-kolam",
+      "title": "Why do households draw geometric patterns (Rangoli / Kolam) at thresholds?",
+      "icon": "🎨",
+      "symbolic_meaning": "Inviting positive cosmic energy (Lakshmi) and practicing daily harmony with all living beings.",
+      "scientific_rationale": "Traditional Rangoli was drawn using pure edible rice flour, providing natural food for ants, birds, and small creatures—a daily practice of Bhuta Yajna (compassion for nature). Sacred geometric patterns (sacred mandalas) also create a visually soothing focal point that reduces anxiety for anyone entering the home.",
+      "elder_wisdom": "A home threshold is the boundary between the wild outside world and domestic peace. Beautiful threshold art sets an intention of warmth, generosity, and safety.",
+      "modern_action": "Support wildlife by leaving birdseed or clean water outside your door, and keep your entryway clean, bright, and welcoming."
+    }
+  ],
+  "life_applications": [
+    {
+      "id": "exam-fear-and-results",
+      "title": "Conquering Exam Fear & The Trap of Overthinking Results",
+      "category": "Student & Career",
+      "icon": "📚",
+      "situation": "You have spent weeks preparing for an exam or interview. As the date approaches, your chest tightens with terror: 'What if I forget everything? What if my parents are disappointed? What if my friends score higher?'",
+      "psychological_breakdown": "Your brain is caught in 'Anticipatory Dread'—living in a catastrophic future that hasn't happened yet. You are expending 80% of your current cognitive energy worrying about the mark sheet rather than reading the textbook in front of you.",
+      "dharmic_concept": "Niṣkāma Karma (Gita 2.47): Karmanye Vadhikaraste Ma Phaleshu Kadachana.",
+      "wisdom_explanation": "Krishna does not say 'don't care about results'. He says: 'You only have legal jurisdiction over your immediate effort; you have zero jurisdiction over the countless variables that determine the outcome.' When you obsess over the result, your focus splits and your performance drops. When you focus 100% on the single paragraph in front of you today, your anxiety dissolves.",
+      "practical_steps": [
+        "Split your day into 'Execution Blocks' (45 mins) and 'Reflection Blocks' (10 mins).",
+        "Whenever your mind drifts to 'what marks will I get?', silently say: 'That is not in my hands right now; this single math problem is.'",
+        "Practice 3 minutes of 4-2-4 deep breathing before opening your study notes."
+      ],
+      "micro_experiment": "Spend the next 60 minutes studying one topic with complete devotion, without checking your phone or calculating your hypothetical GPA. Notice how much lighter your mind feels."
+    },
+    {
+      "id": "social-media-comparison",
+      "title": "Escaping the Trap of Jealousy, Comparison & Feeling Behind in Life",
+      "category": "Mind & Self",
+      "icon": "📱",
+      "situation": "You open Instagram or LinkedIn. An acquaintance has bought a car, another landed an internship in Europe, and someone else is partying on a beach. A sudden wave of inadequacy washes over you: 'Why is everyone winning while I am stuck?'",
+      "psychological_breakdown": "Comparing your unedited internal struggles with everyone else's curated highlight reel creates toxic envy (Matsarya) and feelings of spiritual poverty.",
+      "dharmic_concept": "Svadharma (Authentic Destiny) & Mudita (Delighting in Others' Happiness).",
+      "wisdom_explanation": "In Indian thought, a mango tree does not grieve because it cannot produce coconuts. Each tree has its own season, soil, and harvest. When you obsess over another's success, you abandon your own garden. Celebrating their joy (Mudita) breaks the scarcity mindset and signals to your own mind that abundance exists.",
+      "practical_steps": [
+        "Practice digital fasting: no social feeds for the first 60 minutes after waking up.",
+        "Replace envious scrolling with proactive creation: write, code, exercise, or read.",
+        "Send a genuine congratulatory message to someone you feel jealous of; it immediately kills the poison in your own heart."
+      ],
+      "micro_experiment": "Mute accounts that trigger insecurity for 48 hours. Journal three unique strengths that you genuinely love about your own journey."
+    },
+    {
+      "id": "anger-and-relationships",
+      "title": "Mastering Anger & The Courage to Forgive Before You Burn",
+      "category": "Relationships",
+      "icon": "🔥",
+      "situation": "A close friend breaks your trust or mocks you in public. You feel boiling rage and spend three sleepless nights imagining revenge scenarios and cutting them down.",
+      "psychological_breakdown": "Holding onto anger is like drinking poison and expecting the other person to die. The adrenaline damages your own digestion, sleep, and peace while the other person sleeps soundly.",
+      "dharmic_concept": "Krodha Sammoha (Gita 2.63) & Kshama (Forgiveness as Strength).",
+      "wisdom_explanation": "Krishna warns: 'From anger arises delusion; from delusion, confusion of memory; from confusion of memory, loss of intellect; and from loss of intellect, a person is destroyed.' Forgiveness in Sanatan Dharma is not weakness or being a doormat; it is setting healthy boundaries while refusing to let another person's toxicity live rent-free in your mind.",
+      "practical_steps": [
+        "The 24-Hour Rule: Never send an angry message or make a relationship decision when your heart rate is elevated.",
+        "Separate the action from the person: Recognize that wounded, insecure people wound others.",
+        "Protect your energy: You can forgive someone in your heart while calmly choosing not to keep them in your inner circle."
+      ],
+      "micro_experiment": "Write an unfiltered letter of anger to the person who hurt you on a scrap piece of paper. Then safely burn or shred it. Release the debt and reclaim your peace."
+    },
+    {
+      "id": "apply-impostor-syndrome",
+      "dharma_challenge": "Overcoming Impostor Syndrome & Career Insecurity",
+      "youth_struggle": "I always feel like a fraud at my job or university. I worry people will realize I'm not good enough.",
+      "scripture_framework": "Upanishadic Tat Tvam Asi (You are That infinite potential) and Gita 3.35 on Swadharma.",
+      "core_lesson": "You were born with a distinct mix of virtues, curiosity, and experiences. Impostor syndrome is simply ego in disguise—worrying about projecting a false image. Drop the performance and do the work with sincere curiosity.",
+      "daily_experiment": "Write down 3 real skills you have learned this year. Offer your work as honest service without needing to pretend to know everything."
+    },
+    {
+      "id": "apply-digital-detox-vairagya",
+      "dharma_challenge": "Conquering Screen Addiction & Dopamine Burnout",
+      "youth_struggle": "I waste hours scrolling through reels late into the night and feel empty and exhausted the next morning.",
+      "scripture_framework": "Patanjali Yoga Sutra 1.12: Abhyasa-Vairagya (Mastery through practice and mindful detachment).",
+      "core_lesson": "Your attention is the most sacred currency of your human incarnation. When you scatter it across algorithm-driven clickbait, you bleed life energy (Ojas). Vairagya is not hating the world—it is loving your focus enough to step away from cheap stimulation.",
+      "daily_experiment": "Keep a sacred 'Sunset Screen Pause': put your phone in another room 45 minutes before sleep and read a book or journal instead."
+    },
+    {
+      "id": "apply-managing-toxic-relationships",
+      "dharma_challenge": "Navigating Toxic Friends, Gossip & Envy",
+      "youth_struggle": "Some friends constantly put me down, gossip behind my back, and drag my mood into darkness.",
+      "scripture_framework": "Patanjali's 4 Attitudes for Mental Peace (Maitri, Karuna, Mudita, Upeksha - Sutra 1.33).",
+      "core_lesson": "For friendly people cultivate friendship (Maitri); for suffering people cultivate compassion (Karuna); for virtuous people cultivate joy (Mudita); and for toxic, harmful people cultivate serene indifference (Upeksha). You do not need to fight or hate them—simply practice Upeksha (emotional distance).",
+      "daily_experiment": "Silently decline invitations or conversations that drain your integrity. Guard your peace without guilt."
+    }
+  ],
+  "exploration_lab": {
+    "dilemmas": [
+      {
+        "id": "exam-cheating-dilemma",
+        "title": "The Group Project & The Leaked Question Paper",
+        "scenario": "It's the night before the final semester examination. Your close study circle gets access to a leaked question paper. Everyone is studying the leaked solutions and urges you to do the same: 'Everyone in college is doing it! If you don't look, your GPA will suffer and you won't get placed!'",
+        "options": [
+          {
+            "label": "A. Look at the questions to protect your GPA. You can't afford to be left behind.",
+            "analysis": "This is the path of immediate survival driven by fear of loss (Raga/Dvesha). While it might protect your grade tomorrow, it plants a subtle seed of imposter syndrome in your subconscious. True confidence comes from knowing your knowledge is genuine.",
+            "dharmic_insight": "Dharma warns against 'Adharma-Yukta Labha' (gain acquired through unfair means). It robs the mind of self-respect, which no certificate can restore."
+          },
+          {
+            "label": "B. Refuse to look at the leak, study your authentic notes, and accept whatever legitimate marks you earn.",
+            "analysis": "This requires high moral courage (Abhaya). It may feel terrifying tonight, but it builds the unshakeable self-esteem of a true leader. In the long run, integrity matters far more than a single inflated score.",
+            "dharmic_insight": "Satyam Eva Jayate Nanritam — Truth alone triumphs, not falsehood. The Gita teaches that the highest reward of honest work is an untroubled mind."
+          },
+          {
+            "label": "C. Report the leak anonymously to the examination department.",
+            "analysis": "This embodies courageous civic Dharma (Lokasamgraha). However, it requires balance, discretion, and ensuring you act out of fairness rather than vindictiveness against classmates.",
+            "dharmic_insight": "Upholding justice without malice is the essence of Arjuna's duty in the Kurukshetra conflict."
+          }
+        ]
+      },
+      {
+        "id": "career-vs-family-dilemma",
+        "title": "Following Svadharma vs Living Others' Expectations",
+        "scenario": "Your parents want you to pursue a safe, traditional career path that guarantees social prestige. However, your natural talent, passion, and inner calling lie in an unconventional, creative field. You feel torn between hurting your parents and living a life of quiet regret.",
+        "options": [
+          {
+            "label": "A. Completely surrender your dream and comply silently to keep peace in the family.",
+            "analysis": "While rooted in filial respect, total suppression often turns into bitter resentment in your thirties. Dharma is not passive self-destruction.",
+            "dharmic_insight": "Living another's path out of cowardice leads to spiritual atrophy."
+          },
+          {
+            "label": "B. Rebel angrily, cut communication, and demand your freedom immediately.",
+            "analysis": "This turns a sacred pursuit of purpose into an ego-driven battle. It damages the sacred bond with parents who sacrificed for you.",
+            "dharmic_insight": "Ahimsa and reverence for parents (Matru Devo Bhava) must accompany self-realization."
+          },
+          {
+            "label": "C. Bridge both worlds: prove your dedication through concrete side-projects, explain your vision patiently, and earn their trust with maturity.",
+            "analysis": "This is the Middle Path (Madhyama Marga). It requires double the hard work, but preserves both your family relationships and your authentic purpose.",
+            "dharmic_insight": "Krishna acted as the ultimate bridge-builder, balancing diplomacy, duty, and higher truth."
+          }
+        ]
+      },
+      {
+        "id": "dilemma-whistleblower",
+        "title": "The Workplace Dilemma: Honesty vs Job Security",
+        "situation": "You discover your manager is submitting falsified project metrics to client leadership. If you speak up, your probationary job could be in jeopardy. If you stay silent, innocent team members might take the blame later.",
+        "options": [
+          {
+            "choice": "Stay completely silent to protect your own salary and avoid company politics.",
+            "dharma_analysis": "While self-preservation is a basic human instinct, complicity with deceit binds you into the karmic entanglement of the wrongdoing (Adharma).",
+            "recommended": false
+          },
+          {
+            "choice": "Document the factual data objectively and report it through formal, ethical channels with composure.",
+            "dharma_analysis": "This is Satya (Truth) executed with Viveka (Discernment). You protect the truth without malicious gossip or ego.",
+            "recommended": true
+          },
+          {
+            "choice": "Leak the documents anonymously online on social media to humiliate your manager.",
+            "dharma_analysis": "Public vengeance breeds collateral damage and hostility. Dharma demands seeking resolution through principled courage, not vengeful destruction.",
+            "recommended": false
+          }
+        ]
+      },
+      {
+        "id": "dilemma-duty-vs-personal-passion",
+        "title": "The Student Dilemma: Family Obligation vs Creative Calling",
+        "situation": "Your parents have sacrificed their savings expecting you to join the family engineering firm. However, your natural gift and passion is teaching children in rural communities.",
+        "options": [
+          {
+            "choice": "Run away abruptly without communicating, cutting off all contact with your parents.",
+            "dharma_analysis": "Escapism inflicts severe emotional pain (Himsa) on those who nurtured your early life. Freedom built on cruelty brings remorse.",
+            "recommended": false
+          },
+          {
+            "choice": "Suppress your soul's calling entirely, becoming bitter and resenting your family for the next 30 years.",
+            "dharma_analysis": "Ignoring your true Swadharma leads to psychological depression and chronic friction in the household.",
+            "recommended": false
+          },
+          {
+            "choice": "Earn your foundational financial stability first, while holding honest, loving dialogues with parents to gradually transition toward your calling.",
+            "dharma_analysis": "This embodies the synthesis of Purusharthas: honoring ancestral debt (Pitri Rina) while thoughtfully claiming your soul's authentic calling.",
+            "recommended": true
+          }
+        ]
+      }
+    ],
+    "decode_symbols": [
+      {
+        "id": "shiva-trishula",
+        "name": "The Trishula (Trident) of Lord Shiva",
+        "visual_emoji": "🔱",
+        "teaser": "Why does Lord Shiva always hold a three-pronged spear? Is it just a weapon?",
+        "layers": [
+          {
+            "level": "Layer 1: The Gunas",
+            "detail": "The three prongs symbolize the three fundamental qualities of cosmic nature: Sattva (purity/balance), Rajas (passion/action), and Tamas (inertia/darkness)."
+          },
+          {
+            "level": "Layer 2: The Triads",
+            "detail": "It also represents Past, Present, and Future; Creation, Preservation, and Dissolution; and the three main subtle energy channels (Ida, Pingala, and Sushumna)."
+          },
+          {
+            "level": "Layer 3: The Spiritual Master",
+            "detail": "Shiva holds the trident at the center stem, demonstrating that the enlightened consciousness governs and harmonizes all three forces rather than being enslaved by them."
+          }
+        ]
+      },
+      {
+        "id": "vishnu-conch",
+        "name": "The Shankha (Panchajanya Conch) of Lord Vishnu",
+        "visual_emoji": "🐚",
+        "teaser": "What is the secret meaning behind the sacred spiral conch blown before battle?",
+        "layers": [
+          {
+            "level": "Layer 1: The Sound of Creation",
+            "detail": "When blown, the conch produces the primordial sound vibration 'Om' (Nada Brahman) from which cosmic space emerged."
+          },
+          {
+            "level": "Layer 2: Awakening from Slumber",
+            "detail": "In the Mahabharata, the blowing of the conch called upon human beings to shake off laziness and stand up for righteousness (Dharma)."
+          },
+          {
+            "level": "Layer 3: Sacred Spiral",
+            "detail": "The sacred geometry of the conch mirrors the golden ratio found in galaxies and DNA, reminding us of the divine mathematical harmony underlying creation."
+          }
+        ]
+      }
+    ],
+    "myths_breakdown": [
+      {
+        "statement": "Sanatan Dharma has 33 crore (330 million) Gods.",
+        "verdict": "Misunderstanding",
+        "explanation": "The Sanskrit word in the Vedas is 'Trayastrimshat Koti' (33 Koti). In ancient Vedic Sanskrit, 'Koti' means categories, types, or supreme divisions—NOT crore! The 33 divine categories consist of 8 Vasus (elements), 11 Rudras (sensory/life forces), 12 Adityas (solar months), 1 Indra (vital energy), and 1 Prajapati (creator principle)."
+      },
+      {
+        "statement": "Idol worship means Hindus believe God is literally limited inside a stone.",
+        "verdict": "Misunderstanding",
+        "explanation": "Murti worship is not 'idolatry'; it is 'ideolatry'—giving a tangible anchor to formless divinity. Just as you look at a photograph of your mother and feel deep affection for her (knowing the paper itself is not your mother), a consecrated Murti serves as a focused focal point for human consciousness."
+      }
+    ]
+  },
+  "wisdom_atlas": {
+    "nodes": [
+      {
+        "id": "dharma",
+        "label": "Dharma",
+        "category": "Concept",
+        "summary": "Cosmic order and ethical duty.",
+        "connections": [
+          "karma",
+          "gita",
+          "ahimsa",
+          "svadharma"
+        ]
+      },
+      {
+        "id": "karma",
+        "label": "Karma",
+        "category": "Concept",
+        "summary": "Intentional action and its momentum.",
+        "connections": [
+          "dharma",
+          "moksha",
+          "gita",
+          "samsara"
+        ]
+      },
+      {
+        "id": "atman",
+        "label": "Atman",
+        "category": "Philosophy",
+        "summary": "The pure witness consciousness within.",
+        "connections": [
+          "brahman",
+          "moksha",
+          "upanishads"
+        ]
+      },
+      {
+        "id": "brahman",
+        "label": "Brahman",
+        "category": "Philosophy",
+        "summary": "The all-pervading, infinite reality.",
+        "connections": [
+          "atman",
+          "maya",
+          "om"
+        ]
+      },
+      {
+        "id": "moksha",
+        "label": "Moksha",
+        "category": "Concept",
+        "summary": "Spiritual freedom and self-realization.",
+        "connections": [
+          "atman",
+          "karma",
+          "yoga"
+        ]
+      },
+      {
+        "id": "gita",
+        "label": "Bhagavad Gita",
+        "category": "Scripture",
+        "summary": "Dialogue on courage, duty, and yoga.",
+        "connections": [
+          "dharma",
+          "karma",
+          "krishna"
+        ]
+      },
+      {
+        "id": "krishna",
+        "label": "Lord Krishna",
+        "category": "Divine",
+        "summary": "Embodiment of love, wisdom, and joy.",
+        "connections": [
+          "gita",
+          "bhakti",
+          "dharma"
+        ]
+      },
+      {
+        "id": "ahimsa",
+        "label": "Ahimsa",
+        "category": "Value",
+        "summary": "Non-harm and universal compassion.",
+        "connections": [
+          "dharma",
+          "patanjali",
+          "sewa"
+        ]
+      },
+      {
+        "id": "node-samsara",
+        "label": "Samsara",
+        "domain": "Concepts",
+        "headline": "The Cycle of Change & Becoming",
+        "desc": "The perpetual flow of birth, learning, death, and rebirth. Samsara is not a punishment; it is the universal cosmic classroom where consciousness evolves through repeated experience until spiritual awakening.",
+        "connections": [
+          "Karma",
+          "Moksha",
+          "Atman"
+        ]
+      },
+      {
+        "id": "node-maya",
+        "label": "Maya",
+        "domain": "Philosophy",
+        "headline": "The Cosmic Veil of Illusion",
+        "desc": "The creative power of the universe that makes the temporary, changing world appear permanent. Recognizing Maya prevents you from being heartbroken when worldly circumstances inevitably change.",
+        "connections": [
+          "Brahman",
+          "Atman",
+          "Moksha"
+        ]
+      },
+      {
+        "id": "node-purusharthas",
+        "label": "Purusharthas",
+        "domain": "Values",
+        "headline": "The 4 Pillars of a Whole Life",
+        "desc": "The balanced blueprint for human living: Dharma (Ethics), Artha (Financial Security & Ambition), Kama (Sensory & Artistic Joy), and Moksha (Spiritual Freedom). None should be neglected.",
+        "connections": [
+          "Dharma",
+          "Moksha"
+        ]
+      },
+      {
+        "id": "node-upanishads",
+        "label": "Upanishads",
+        "domain": "Scriptures",
+        "headline": "The Philosophical Heart of the Vedas",
+        "desc": "Dialogue-based treatises exploring the deepest mysteries of consciousness, reality, and inner freedom through poetic inquiries between teacher and student.",
+        "connections": [
+          "Brahman",
+          "Atman",
+          "Bhagavad Gita"
+        ]
+      },
+      {
+        "id": "node-yoga",
+        "label": "Yoga",
+        "domain": "Concepts",
+        "headline": "The Science of Inner Union",
+        "desc": "Far beyond physical gymnastics, Yoga is the stilling of mental fluctuations (Chitta Vritti Nirodha) so the pure witness consciousness can shine in its true radiant nature.",
+        "connections": [
+          "Atman",
+          "Bhagavad Gita"
+        ]
+      },
+      {
+        "id": "node-bhakti",
+        "label": "Bhakti",
+        "domain": "Values",
+        "headline": "Loving Surrender & Devotion",
+        "desc": "The path of unconditional love and emotional surrender to the Divine. It transforms ordinary emotional turmoil into sacred sweetness and unshakeable trust.",
+        "connections": [
+          "Lord Krishna",
+          "Moksha"
+        ]
+      },
+      {
+        "id": "node-satya",
+        "label": "Satya",
+        "domain": "Values",
+        "headline": "Truthfulness in Thought & Action",
+        "desc": "Aligning your thoughts, words, and actions with reality. Satya must always be balanced with Ahimsa (non-harm), speaking truth that elevates and heals rather than wounds.",
+        "connections": [
+          "Ahimsa",
+          "Dharma"
+        ]
+      },
+      {
+        "id": "node-lord-shiva",
+        "label": "Lord Shiva",
+        "domain": "Divine",
+        "headline": "The Still Witness & Transformer",
+        "desc": "The embodiment of stillness, ascetic mastery, and the dissolution of ignorance and ego. Shiva represents the calm, silent space of pure awareness untouched by time.",
+        "connections": [
+          "Brahman",
+          "Yoga"
+        ]
+      }
+    ]
+  },
+  "intergenerational_bridge": {
+    "stories": [
+      {
+        "title": "Why My Dadi Still Fasted on Mondays",
+        "author": "Ananya, 21 (College Student)",
+        "elder": "Savitri Devi, 78 (Grandmother)",
+        "story": "I used to think my grandmother's Monday fasts were superstitious self-punishment. One afternoon I finally asked her why she did it. She smiled and said: 'Beti, when your grandfather was ill forty years ago and we had very little money, Monday was the one day I trained my stomach to obey my mind. When you learn to say NO to food for one day, you never become a slave to desires, fear, or difficult times.' It blew my mind. What I thought was blind ritual was actually profound stoic mental discipline.",
+        "lesson": "Discipline over appetite creates mental sovereignty."
+      },
+      {
+        "title": "The Meaning of the Neem Leaves on New Year",
+        "author": "Rohan, 23 (Software Engineer)",
+        "elder": "K. V. Raman, 82 (Grandfather)",
+        "story": "During Ugadi, my grandfather would insist we eat a mixture of neem flowers and jaggery (Bevu Bella). As kids we hated the bitter neem. He sat me down and explained: 'Life is not a permanent cup of sugar, Rohan. Joy and bitterness come together. If you only train yourself for sweetness, the first failure will break you. Swallow the bitter with the sweet with an even mind.' I think of this every time a software sprint goes wrong.",
+        "lesson": "Equanimity in the face of inevitable life dualities (Sukha & Dukha)."
+      }
+    ],
+    "prompts_to_ask_elders": [
+      "What was the most difficult period of your youth, and what gave you inner strength to endure it?",
+      "Is there a family tradition you hold dear that you wish we understood better?",
+      "What has changed about human relationships and peace of mind between your generation and ours?",
+      "How did you handle grief or disappointment before smartphones and digital therapy existed?"
+    ]
+  }
+}
